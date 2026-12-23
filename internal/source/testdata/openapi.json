@@ -1,0 +1,157 @@
+{
+  "openapi": "3.0.0",
+  "info": {"title": "Test API", "version": "1.0.0"},
+  "paths": {
+    "/authentication/token": {
+      "post": {
+        "summary": "Войти",
+        "operationId": "auth_login",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {"$ref": "#/components/schemas/AuthenticationModel"}
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "ok",
+            "content": {
+              "application/json": {
+                "schema": {"$ref": "#/components/schemas/TokenDto"}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/items/{id}/state": {
+      "get": {
+        "summary": "Состояние",
+        "operationId": "item_state",
+        "security": [{"Bearer": []}],
+        "responses": {
+          "200": {
+            "description": "ok",
+            "content": {
+              "application/json": {
+                "schema": {"$ref": "#/components/schemas/ItemState"}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/items/state": {
+      "get": {
+        "summary": "Состояние",
+        "operationId": "items_state",
+        "security": [{"Bearer": []}],
+        "responses": {
+          "200": {"description": "ok"}
+        }
+      }
+    },
+    "/items/add": {
+      "post": {
+        "summary": "Добавить элементы",
+        "operationId": "items_add",
+        "security": [{"Bearer": []}],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {"$ref": "#/components/schemas/AddArgs"}
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "ok",
+            "content": {
+              "application/json": {
+                "schema": {"type": "object", "properties": {"ok": {"type": "boolean"}}}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/items/delete": {
+      "post": {
+        "summary": "Удалить элементы",
+        "operationId": "items_delete",
+        "security": [{"Bearer": []}],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {"$ref": "#/components/schemas/DeleteArgs"}
+            }
+          }
+        },
+        "responses": {"200": {"description": "ok"}}
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AuthenticationModel": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["Login"],
+        "properties": {
+          "Login": {"type": "string"},
+          "Password": {"type": "string", "nullable": true}
+        }
+      },
+      "TokenDto": {
+        "type": "object",
+        "required": ["token"],
+        "properties": {
+          "token": {"type": "string"},
+          "expiresAt": {"type": "string", "format": "date-time", "nullable": true}
+        }
+      },
+      "ItemState": {
+        "type": "object",
+        "properties": {
+          "id": {"type": "string", "nullable": true},
+          "items": {
+            "type": "array",
+            "items": {"$ref": "#/components/schemas/Item"}
+          }
+        }
+      },
+      "Item": {
+        "type": "object",
+        "properties": {
+          "name": {"type": "string"}
+        }
+      },
+      "AddArgs": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {"$ref": "#/components/schemas/ItemAdd"}
+          }
+        }
+      },
+      "ItemAdd": {
+        "type": "object",
+        "required": ["name"],
+        "properties": {
+          "name": {"type": "string"}
+        }
+      },
+      "DeleteArgs": {
+        "type": "object",
+        "properties": {
+          "ids": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    }
+  }
+}

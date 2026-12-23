@@ -1,7 +1,12 @@
 package main
 
-import "fmt"
+import (
+	"context"
+	"os"
+
+	"github.com/AlekseyIrlik/MDO-QA-util/internal/cli"
+)
 
 func main() {
-	fmt.Println("MDO QA util")
+	os.Exit(cli.Run(context.Background(), os.Args[1:], os.Stdout, os.Stderr))
 }
