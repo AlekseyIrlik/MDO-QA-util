@@ -14,13 +14,29 @@ CLI-утилита для автоматизированного тестиро�
 
 ## Сборка
 
-    go build -o bin/mdo-qa ./cmd/mdo-qa
+    ./scripts/build.sh
 
 ## Запуск
 
-    go run ./cmd/mdo-qa
+Первый этап — синхронизация и валидация тестов из OpenAPI:
+
+    mdo-qa --sync-tests --config tests/suite.yaml \
+        --tests-source openapi+https://<host>/openapi.json
+
+Источник тестов задаётся URI вида `<провайдер>+<транспорт>://...`.
+Сейчас поддерживается провайдер `openapi` с транспортами `http`, `https` и `file`:
+
+    openapi+file:///path/to/openapi.json
+
+Команда генерирует `suite.yaml`, по одному YAML-тесту на операцию в `operations/`
+и JSON Schema ответов в `schemas/`, затем валидирует и синхронизирует их с
+каталогом `--config`. Тесты, исчезнувшие из источника, удаляются.
 
 ## Проверка
 
     go vet ./...
     go test ./...
+
+## Документация
+
+Подробное описание архитектуры и работы кода: [docs/how-it-works.md](docs/how-it-works.md).
