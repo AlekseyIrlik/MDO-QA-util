@@ -1,0 +1,65 @@
+version: "2"
+
+run:
+  timeout: 3m
+  tests: true
+
+formatters:
+  enable:
+    - gofmt      # базовое форматирование
+    - goimports  # сортировка и очистка импортов
+  settings:
+    goimports:
+      local-prefixes:
+        - https://github.com/AlekseyIrlik/MDO-QA-util
+
+linters:
+  default: standard # включает govet, errcheck, staticcheck, unused, ineffassign
+  enable:
+    # Поиск багов и утечек
+    - bodyclose      # незакрытые HTTP response.Body
+    - sqlclosecheck  # незакрытые sql.Rows и sql.Stmt
+    - rowserrcheck   # проверка rows.Err() после итерации
+    - contextcheck   # передача context.Background() вместо родительского контекста
+    - nilerr         # возврат nil при ненулевой ошибке (if err != nil { return nil })
+    - errorlint      # правильная работа с errors.Is / errors.As и %w
+    - copyloopvar    # копирование переменных цикла (актуально для Go 1.22+)
+
+    # Безопасность и производительность
+    - gosec          # базовый аудит безопасности (SQL-инъекции, слабая криптография и т.д.)
+    - prealloc       # подсказки по предварительной аллокации слайсов
+    - gocritic       # умные диагностические проверки и оптимизации
+
+    # Читаемость и поддерживаемость
+    - revive         # современная замена golint с гибкими правилами
+    - misspell       # опечатки в комментариях и строках
+    - unconvert      # лишние приведения типов
+    - unparam        # неиспользуемые параметры функций
+
+  settings:
+    errcheck:
+      check-type-assertions: true
+      check-blank: true
+    govet:
+      enable-all: true
+      disable:
+        - fieldalignment # отключаем, чтобы не заставлять вручную выравнивать поля структур ради байтов
+    revive:
+      rules:
+        - name: var-naming
+        - name: exported
+          disabled: true # не требуем doc-комментарии на каждый публичный тип/метод в обычных проектах
+
+  exclusions:
+    presets:
+      - comments
+      - std-error-handling
+      - common-false-positives
+    rules:
+      # Ослабляем проверки в тестах
+      - path: _test\.go
+        linters:
+          - errcheck
+          - gosec
+          - gocritic
+          - prealloc
