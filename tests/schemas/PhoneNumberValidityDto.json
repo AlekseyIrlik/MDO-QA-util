@@ -1,0 +1,53 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "is_possible": {
+      "description": "IsPossible",
+      "title": "IsPossible",
+      "type": "boolean"
+    },
+    "is_possible_reason": {
+      "anyOf": [
+        {
+          "title": "IsPossibleReason",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "IsPossibleReason"
+    },
+    "is_possible_short_number": {
+      "description": "IsPossibleShortNumber",
+      "title": "IsPossibleShortNumber",
+      "type": "boolean"
+    },
+    "is_possible_short_number_for_region": {
+      "description": "IsPossibleShortNumberForRegion",
+      "title": "IsPossibleShortNumberForRegion",
+      "type": "boolean"
+    },
+    "is_valid": {
+      "description": "IsValid",
+      "title": "IsValid",
+      "type": "boolean"
+    },
+    "is_valid_for_region": {
+      "description": "IsValidForRegion",
+      "title": "IsValidForRegion",
+      "type": "boolean"
+    },
+    "is_valid_short_number": {
+      "description": "IsValidShortNumber",
+      "title": "IsValidShortNumber",
+      "type": "boolean"
+    },
+    "is_valid_short_number_for_region": {
+      "description": "IsValidShortNumberForRegion",
+      "title": "IsValidShortNumberForRegion",
+      "type": "boolean"
+    }
+  },
+  "type": "object"
+}

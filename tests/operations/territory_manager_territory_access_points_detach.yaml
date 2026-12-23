@@ -1,0 +1,13 @@
+name: отсоединить точки доступа от территории
+method: POST
+endpoint: /scheme/territory/territory_access_points_detach
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  items:
+    - {}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/TerritoryAccessPointsDetachResponse.json

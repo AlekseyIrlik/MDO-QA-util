@@ -1,0 +1,30 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "anyOf": [
+        {
+          "title": "ID",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ID"
+    },
+    "title": {
+      "anyOf": [
+        {
+          "title": "Title",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Title"
+    }
+  },
+  "type": "object"
+}

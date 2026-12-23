@@ -1,0 +1,66 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "calendar_apply": {
+      "$ref": "./ProductionCalendarApplyType.json",
+      "description": "CalendarApply",
+      "title": "CalendarApply"
+    },
+    "cycles": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./WorktimeScheduleCycle.json"
+          },
+          "title": "Cycles",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Cycles"
+    },
+    "norms": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./WorktimeNorms.json"
+            }
+          ],
+          "title": "Norms"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Norms"
+    },
+    "rules": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./WorktimeRules.json"
+            }
+          ],
+          "title": "Rules"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Rules"
+    },
+    "schedule_cycle_type": {
+      "$ref": "./CycleType.json",
+      "description": "ScheduleCycleType",
+      "title": "ScheduleCycleType"
+    }
+  },
+  "required": [
+    "schedule_cycle_type"
+  ],
+  "type": "object"
+}

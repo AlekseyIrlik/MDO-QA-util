@@ -1,0 +1,38 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "operators_ids": {
+      "description": "OperatorsIds",
+      "items": {
+        "type": "string"
+      },
+      "title": "OperatorsIds",
+      "type": "array"
+    },
+    "type": {
+      "$ref": "./GroupAccessModeType.json",
+      "description": "ModeType",
+      "title": "ModeType"
+    },
+    "visitors_ids": {
+      "anyOf": [
+        {
+          "items": {
+            "type": "string"
+          },
+          "title": "VisitorsIds",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "VisitorsIds"
+    }
+  },
+  "required": [
+    "type",
+    "operators_ids"
+  ],
+  "type": "object"
+}

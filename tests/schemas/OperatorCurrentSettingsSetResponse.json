@@ -1,0 +1,21 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "changes": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./EntityModificationOfOwnerCommonDataDto.json"
+          },
+          "title": "Changes",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Changes"
+    }
+  },
+  "type": "object"
+}

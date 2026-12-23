@@ -1,0 +1,38 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "current": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./OperatorDto.json"
+            }
+          ],
+          "title": "Current"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Current"
+    },
+    "old": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./OperatorDto.json"
+            }
+          ],
+          "title": "Old"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Old"
+    }
+  },
+  "type": "object"
+}

@@ -1,0 +1,57 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "format": {
+      "default": "pdf",
+      "description": "Format",
+      "oneOf": [
+        {
+          "$ref": "./ReportOutputFormatType.json"
+        }
+      ],
+      "title": "формат"
+    },
+    "generate_debug_info": {
+      "description": "GenerateDebugInfo",
+      "title": "GenerateDebugInfo",
+      "type": "boolean"
+    },
+    "is_required_auth": {
+      "description": "IsRequiredAuth",
+      "title": "требуется авторизация",
+      "type": "boolean"
+    },
+    "is_required_https": {
+      "description": "IsRequiredHttps",
+      "title": "требуется безопасное соединение",
+      "type": "boolean"
+    },
+    "records_count_max": {
+      "default": 5000,
+      "description": "RecordsCountMax",
+      "title": "максимальное количество записей",
+      "type": "integer"
+    },
+    "ttl": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./TimeSpan.json"
+            }
+          ],
+          "title": "время доступности"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Ttl"
+    }
+  },
+  "required": [
+    "format",
+    "records_count_max"
+  ],
+  "type": "object"
+}

@@ -1,0 +1,16 @@
+{
+  "description": "",
+  "enum": [
+    "with_confirm",
+    "with_escort"
+  ],
+  "type": "string",
+  "x-enum-descriptions": [
+    "WithConfirm",
+    "WithEscort"
+  ],
+  "x-enumNames": [
+    "с подтверждением",
+    "с сопровождением"
+  ]
+}

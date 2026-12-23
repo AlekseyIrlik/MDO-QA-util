@@ -1,0 +1,13 @@
+name: задать основное изображение субъектов
+method: POST
+endpoint: /organization/subject/subjects_primary_photo_set
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  items:
+    - {}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/SubjectsPrimaryPhotoSetResponse.json

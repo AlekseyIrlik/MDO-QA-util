@@ -1,0 +1,7 @@
+name: закрыть территорию
+method: POST
+endpoint: /territory/${ID}/close
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+expected_status_code: 200

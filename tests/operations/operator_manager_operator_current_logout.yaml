@@ -1,0 +1,7 @@
+name: выполнить выход текущим оператором
+method: POST
+endpoint: /manage/operator/operator_current_logout
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+expected_status_code: 200

@@ -1,0 +1,26 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "created_by": {
+      "$ref": "./UserPrincipalDigestDto.json",
+      "description": "CreatedBy",
+      "title": "CreatedBy"
+    },
+    "file": {
+      "$ref": "./FileDto.json",
+      "description": "File",
+      "title": "File"
+    },
+    "template": {
+      "$ref": "./ReportTemplateDigestDto.json",
+      "description": "Template",
+      "title": "Template"
+    }
+  },
+  "required": [
+    "template",
+    "created_by",
+    "file"
+  ],
+  "type": "object"
+}

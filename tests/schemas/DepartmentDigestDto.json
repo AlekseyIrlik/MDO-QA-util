@@ -1,0 +1,62 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "can_delete": {
+      "anyOf": [
+        {
+          "title": "CanDelete",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CanDelete"
+    },
+    "can_write": {
+      "anyOf": [
+        {
+          "title": "CanWrite",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CanWrite"
+    },
+    "id": {
+      "description": "Id",
+      "title": "Id",
+      "type": "string"
+    },
+    "parent_department_id": {
+      "anyOf": [
+        {
+          "title": "ParentDepartmentId",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ParentDepartmentId"
+    },
+    "title": {
+      "anyOf": [
+        {
+          "title": "Title",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Title"
+    }
+  },
+  "required": [
+    "id"
+  ],
+  "type": "object"
+}

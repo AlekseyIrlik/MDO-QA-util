@@ -1,0 +1,16 @@
+{
+  "description": "",
+  "enum": [
+    "week_cycle",
+    "shift_cycle"
+  ],
+  "type": "string",
+  "x-enum-descriptions": [
+    "WeekCycle",
+    "ShiftCycle"
+  ],
+  "x-enumNames": [
+    "недельный",
+    "сменный"
+  ]
+}

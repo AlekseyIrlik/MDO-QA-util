@@ -1,0 +1,54 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "e164": {
+      "anyOf": [
+        {
+          "title": "E164",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "E164"
+    },
+    "international": {
+      "anyOf": [
+        {
+          "title": "International",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "International"
+    },
+    "national": {
+      "anyOf": [
+        {
+          "title": "National",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "National"
+    },
+    "original": {
+      "anyOf": [
+        {
+          "title": "Original",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Original"
+    }
+  },
+  "type": "object"
+}

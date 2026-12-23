@@ -1,0 +1,13 @@
+name: изменить операторов
+method: POST
+endpoint: /manage/operator/operators_modify
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  items:
+    - id: ${ID}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/OperatorsModifyResponse.json

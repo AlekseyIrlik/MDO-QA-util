@@ -1,0 +1,15 @@
+name: разделить территории
+method: POST
+endpoint: /scheme/territory/territories_split
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  items:
+    - source_territory_id: ${SOURCE_TERRITORY_ID}
+      territory_add:
+        title: ${TITLE}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/TerritoriesSplitResponse.json

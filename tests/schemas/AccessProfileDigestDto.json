@@ -1,0 +1,71 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "can_delete": {
+      "anyOf": [
+        {
+          "title": "CanDelete",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CanDelete"
+    },
+    "can_write": {
+      "anyOf": [
+        {
+          "title": "CanWrite",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CanWrite"
+    },
+    "description": {
+      "anyOf": [
+        {
+          "title": "Description",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Description"
+    },
+    "id": {
+      "anyOf": [
+        {
+          "title": "Id",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Id"
+    },
+    "is_private": {
+      "description": "IsPrivate",
+      "title": "IsPrivate",
+      "type": "boolean"
+    },
+    "title": {
+      "anyOf": [
+        {
+          "title": "Title",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Title"
+    }
+  },
+  "type": "object"
+}

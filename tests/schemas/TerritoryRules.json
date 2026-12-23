@@ -1,0 +1,42 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "allow_access_by_one_factor": {
+      "anyOf": [
+        {
+          "title": "AllowAccessByOneFactor",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "AllowAccessByOneFactor"
+    },
+    "allow_entry_out_of_schedule_access": {
+      "anyOf": [
+        {
+          "title": "AllowEntryOutOfScheduleAccess",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "AllowEntryOutOfScheduleAccess"
+    },
+    "allow_exit_out_of_schedule_access": {
+      "anyOf": [
+        {
+          "title": "AllowExitOutOfScheduleAccess",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "AllowExitOutOfScheduleAccess"
+    }
+  },
+  "type": "object"
+}

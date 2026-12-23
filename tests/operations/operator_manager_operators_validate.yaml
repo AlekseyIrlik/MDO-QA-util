@@ -1,0 +1,13 @@
+name: проверка допустимости атрибутов операторов
+method: POST
+endpoint: /manage/operator/operators_validate
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  items:
+    - {}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/OperatorsValidateResponse.json

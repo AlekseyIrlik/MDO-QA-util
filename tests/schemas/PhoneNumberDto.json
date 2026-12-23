@@ -1,0 +1,110 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "country_code": {
+      "anyOf": [
+        {
+          "format": "int32",
+          "title": "CountryCode",
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CountryCode"
+    },
+    "country_code_source": {
+      "anyOf": [
+        {
+          "title": "CountryCodeSource",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CountryCodeSource"
+    },
+    "extension": {
+      "anyOf": [
+        {
+          "title": "Extension",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Extension"
+    },
+    "has_number_of_leading_zeros": {
+      "description": "HasNumberOfLeadingZeros",
+      "title": "HasNumberOfLeadingZeros",
+      "type": "boolean"
+    },
+    "national_number": {
+      "anyOf": [
+        {
+          "format": "uint64",
+          "title": "NationalNumber",
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "NationalNumber"
+    },
+    "number_of_leading_zeros": {
+      "anyOf": [
+        {
+          "format": "int32",
+          "title": "NumberOfLeadingZeros",
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "NumberOfLeadingZeros"
+    },
+    "preferred_domestic_carrier_code": {
+      "anyOf": [
+        {
+          "title": "PreferredDomesticCarrierCode",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "PreferredDomesticCarrierCode"
+    },
+    "region": {
+      "anyOf": [
+        {
+          "title": "Region",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Region"
+    },
+    "type": {
+      "anyOf": [
+        {
+          "title": "Type",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Type"
+    }
+  },
+  "type": "object"
+}

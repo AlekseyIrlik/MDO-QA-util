@@ -1,0 +1,168 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "can_delete": {
+      "anyOf": [
+        {
+          "title": "CanDelete",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CanDelete"
+    },
+    "can_write": {
+      "anyOf": [
+        {
+          "title": "CanWrite",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CanWrite"
+    },
+    "created_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "CreatedAt",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CreatedAt"
+    },
+    "created_by": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./UserPrincipalDigestDto.json"
+            }
+          ],
+          "title": "CreatedBy"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CreatedBy"
+    },
+    "deleted_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "DeletedAt",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "DeletedAt"
+    },
+    "deleted_by": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./UserPrincipalDigestDto.json"
+            }
+          ],
+          "title": "DeletedBy"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "DeletedBy"
+    },
+    "deletion_time": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "DeletionTime",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "DeletionTime"
+    },
+    "field_set": {
+      "$ref": "./CustomFieldSetDto.json",
+      "description": "FieldSet",
+      "title": "FieldSet"
+    },
+    "id": {
+      "description": "Id",
+      "title": "Id",
+      "type": "string"
+    },
+    "modified_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "ModifiedAt",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ModifiedAt"
+    },
+    "modified_by": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./UserPrincipalDigestDto.json"
+            }
+          ],
+          "title": "ModifiedBy"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ModifiedBy"
+    },
+    "order": {
+      "description": "Order",
+      "format": "int32",
+      "title": "Order",
+      "type": "integer"
+    },
+    "parameters": {
+      "anyOf": [
+        {
+          "title": "Parameters"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Parameters"
+    },
+    "title": {
+      "description": "Title",
+      "title": "Title",
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "order",
+    "field_set"
+  ],
+  "type": "object"
+}

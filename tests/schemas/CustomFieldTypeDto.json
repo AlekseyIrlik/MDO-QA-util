@@ -1,0 +1,31 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "name": {
+      "description": "Name",
+      "title": "Name",
+      "type": "string"
+    },
+    "parameters_schema": {
+      "anyOf": [
+        {
+          "title": "ParametersSchema"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ParametersSchema"
+    },
+    "title": {
+      "description": "Title",
+      "title": "Title",
+      "type": "string"
+    }
+  },
+  "required": [
+    "name",
+    "title"
+  ],
+  "type": "object"
+}

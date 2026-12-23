@@ -1,0 +1,11 @@
+name: удалить точки доступа по наименованиям узлов кластера
+method: POST
+endpoint: /scheme/access_point/access_points_delete_by_node_names
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body: {}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/AccessPointsDeleteByNodeNamesResponse.json

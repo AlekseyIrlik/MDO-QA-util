@@ -1,0 +1,29 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "access_profiles": {
+      "description": "AccessProfiles",
+      "items": {
+        "$ref": "./OrderedAccessProfileDto.json"
+      },
+      "title": "AccessProfiles",
+      "type": "array"
+    },
+    "id": {
+      "description": "Id",
+      "title": "Id",
+      "type": "string"
+    },
+    "source": {
+      "$ref": "./ActiveAccessProfileSource.json",
+      "description": "Source",
+      "title": "Source"
+    }
+  },
+  "required": [
+    "id",
+    "access_profiles",
+    "source"
+  ],
+  "type": "object"
+}

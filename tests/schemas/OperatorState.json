@@ -1,0 +1,43 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "blocked_until_date": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./DateTime.json"
+            }
+          ],
+          "title": "вход заблокирован до"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "BlockedUntil"
+    },
+    "enabled": {
+      "description": "Enabled",
+      "title": "включен",
+      "type": "boolean"
+    },
+    "general_state": {
+      "$ref": "./GeneralStateType.json",
+      "description": "GeneralState",
+      "title": "состояние"
+    },
+    "password_change_required": {
+      "description": "PasswordChangeRequired",
+      "title": "требуется смена пароля",
+      "type": "boolean"
+    },
+    "sessions_count": {
+      "description": "SessionsCount",
+      "format": "int32",
+      "title": "активных сессий",
+      "type": "integer"
+    }
+  },
+  "type": "object"
+}

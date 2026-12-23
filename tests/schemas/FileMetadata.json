@@ -1,0 +1,30 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "content_type": {
+      "anyOf": [
+        {
+          "title": "тип содержимого файла",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "обозначение типов данных, которые могут содержаться в файле"
+    },
+    "created_timestamp": {
+      "description": "метка времени создания файла",
+      "format": "date-time",
+      "title": "метка времени создания файла",
+      "type": "string"
+    },
+    "size": {
+      "description": "количество данных, которые занимает файл на устройстве хранения",
+      "format": "int64",
+      "title": "размер файла",
+      "type": "integer"
+    }
+  },
+  "type": "object"
+}

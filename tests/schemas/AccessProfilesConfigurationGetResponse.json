@@ -1,0 +1,14 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "item": {
+      "$ref": "./AccessProfileConfigurationDto.json",
+      "description": "элемент",
+      "title": "элемент"
+    }
+  },
+  "required": [
+    "item"
+  ],
+  "type": "object"
+}

@@ -1,0 +1,5 @@
+{
+  "description": "адрес сетевого ресурса, через который осуществляется доступ к определённому сервису",
+  "example": "\u003cnode\u003e/\u003cnamespace\u003e/\u003cname\u003e/\u003cdetails\u003e",
+  "type": "string"
+}

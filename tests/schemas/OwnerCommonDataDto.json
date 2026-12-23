@@ -1,0 +1,31 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "data": {
+      "anyOf": [
+        {
+          "title": "Data"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Data"
+    },
+    "key": {
+      "description": "Key",
+      "title": "Key",
+      "type": "string"
+    },
+    "owner": {
+      "description": "Owner",
+      "title": "Owner",
+      "type": "string"
+    }
+  },
+  "required": [
+    "owner",
+    "key"
+  ],
+  "type": "object"
+}

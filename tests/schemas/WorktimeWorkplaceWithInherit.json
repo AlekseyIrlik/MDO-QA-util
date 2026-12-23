@@ -1,0 +1,38 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "inherited_from": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./DepartmentDigestDto.json"
+            }
+          ],
+          "title": "InheritedFrom"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "InheritedFrom"
+    },
+    "workplace": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./LocationsLaborDisciplineAccountingDto.json"
+            }
+          ],
+          "title": "Workplace"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Workplace"
+    }
+  },
+  "type": "object"
+}

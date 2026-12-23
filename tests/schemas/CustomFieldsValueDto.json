@@ -1,0 +1,21 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "field_set_id": {
+      "description": "FieldSetId",
+      "title": "FieldSetId",
+      "type": "string"
+    },
+    "field_values": {
+      "additionalProperties": {},
+      "description": "FieldValues",
+      "title": "FieldValues",
+      "type": "object"
+    }
+  },
+  "required": [
+    "field_set_id",
+    "field_values"
+  ],
+  "type": "object"
+}

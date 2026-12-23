@@ -1,0 +1,69 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "apb_state": {
+      "$ref": "./ApbStateType.json",
+      "description": "ApbState",
+      "title": "ApbState"
+    },
+    "id": {
+      "description": "Id",
+      "title": "Id",
+      "type": "string"
+    },
+    "perimeter_entry_timestamp": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "PerimeterEntryTimestamp",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "PerimeterEntryTimestamp"
+    },
+    "territory_entry_timestamp": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "TerritoryEntryTimestamp",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "TerritoryEntryTimestamp"
+    },
+    "territory_id": {
+      "anyOf": [
+        {
+          "title": "TerritoryId",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "TerritoryId"
+    },
+    "title": {
+      "anyOf": [
+        {
+          "title": "Title",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Title"
+    }
+  },
+  "required": [
+    "id"
+  ],
+  "type": "object"
+}

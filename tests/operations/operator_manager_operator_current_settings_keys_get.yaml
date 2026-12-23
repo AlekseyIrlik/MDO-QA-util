@@ -1,0 +1,12 @@
+name: получить ключи настроек текущего оператора по префиксу
+method: POST
+endpoint: /manage/operator/operator_current_settings_keys_get
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  prefix: ${PREFIX}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/OperatorCurrentSettingsKeysGetResponse.json

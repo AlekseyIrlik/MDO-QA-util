@@ -1,0 +1,7 @@
+name: задать правила территории
+method: POST
+endpoint: /territory/${ID}/rules_set
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+expected_status_code: 200

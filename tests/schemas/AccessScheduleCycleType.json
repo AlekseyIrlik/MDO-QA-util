@@ -1,0 +1,19 @@
+{
+  "description": "",
+  "enum": [
+    "undefined",
+    "weekly",
+    "shift"
+  ],
+  "type": "string",
+  "x-enum-descriptions": [
+    "Undefined",
+    "Weekly",
+    "Shift"
+  ],
+  "x-enumNames": [
+    "Undefined",
+    "недельный",
+    "сменный"
+  ]
+}

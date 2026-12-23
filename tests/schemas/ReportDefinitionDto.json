@@ -1,0 +1,202 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "can_delete": {
+      "anyOf": [
+        {
+          "title": "CanDelete",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CanDelete"
+    },
+    "can_write": {
+      "anyOf": [
+        {
+          "title": "CanWrite",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CanWrite"
+    },
+    "categories": {
+      "description": "Categories",
+      "items": {
+        "$ref": "./KeyValuePairOfStringAndLocalizedString.json"
+      },
+      "title": "Categories",
+      "type": "array"
+    },
+    "created_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "CreatedAt",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CreatedAt"
+    },
+    "created_by": {
+      "$ref": "./UserPrincipalDigestDto.json",
+      "description": "CreatedBy",
+      "title": "CreatedBy"
+    },
+    "deleted_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "DeletedAt",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "DeletedAt"
+    },
+    "deleted_by": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./UserPrincipalDigestDto.json"
+            }
+          ],
+          "title": "DeletedBy"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "DeletedBy"
+    },
+    "description": {
+      "anyOf": [
+        {
+          "title": "Description",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Description"
+    },
+    "id": {
+      "description": "ID",
+      "title": "ID",
+      "type": "string"
+    },
+    "modified_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "ModifiedAt",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ModifiedAt"
+    },
+    "modified_by": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./UserPrincipalDigestDto.json"
+            }
+          ],
+          "title": "ModifiedBy"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ModifiedBy"
+    },
+    "output_parameters": {
+      "$ref": "./ReportOutputParametersDto.json",
+      "description": "OutputParameters",
+      "title": "OutputParameters"
+    },
+    "output_parameters_schema": {
+      "anyOf": [
+        {
+          "title": "OutputParametersSchema"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "OutputParametersSchema"
+    },
+    "parameters": {
+      "anyOf": [
+        {
+          "title": "Parameters"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Parameters"
+    },
+    "parameters_schema": {
+      "anyOf": [
+        {
+          "title": "ParametersSchema"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ParametersSchema"
+    },
+    "tags": {
+      "anyOf": [
+        {
+          "items": {
+            "type": "string"
+          },
+          "title": "Tags",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Tags"
+    },
+    "template_name": {
+      "description": "TemplateName",
+      "title": "TemplateName",
+      "type": "string"
+    },
+    "title": {
+      "description": "Title",
+      "title": "Title",
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "created_by",
+    "template_name",
+    "title",
+    "categories",
+    "output_parameters"
+  ],
+  "type": "object"
+}

@@ -1,0 +1,87 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "can_delete": {
+      "anyOf": [
+        {
+          "title": "CanDelete",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CanDelete"
+    },
+    "can_write": {
+      "anyOf": [
+        {
+          "title": "CanWrite",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CanWrite"
+    },
+    "categories": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./KeyValuePairOfStringAndLocalizedString.json"
+          },
+          "title": "Categories",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Categories"
+    },
+    "description": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./LocalizedString.json"
+            }
+          ],
+          "title": "Description"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Description"
+    },
+    "endpoint": {
+      "$ref": "./EndpointSignature.json",
+      "description": "Endpoint",
+      "title": "Endpoint"
+    },
+    "id": {
+      "description": "Id",
+      "title": "Id",
+      "type": "string"
+    },
+    "title": {
+      "description": "Title",
+      "title": "Title",
+      "type": "string"
+    },
+    "type": {
+      "$ref": "./EntityNameTitle.json",
+      "description": "Type",
+      "title": "Type"
+    }
+  },
+  "required": [
+    "id",
+    "endpoint",
+    "title",
+    "type"
+  ],
+  "type": "object"
+}

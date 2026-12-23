@@ -1,0 +1,9 @@
+name: снять временную блокировку операторов
+method: POST
+endpoint: /manage/operator/operators_unblock
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body: {}
+expected_status_code: 200

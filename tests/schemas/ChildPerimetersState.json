@@ -1,0 +1,28 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "endpoint": {
+      "$ref": "./EndpointSignature.json",
+      "description": "Endpoint",
+      "title": "Endpoint"
+    },
+    "general_state": {
+      "$ref": "./GeneralStateType.json",
+      "description": "GeneralState",
+      "title": "GeneralState"
+    },
+    "title": {
+      "anyOf": [
+        {
+          "title": "Title",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Title"
+    }
+  },
+  "type": "object"
+}

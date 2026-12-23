@@ -1,0 +1,16 @@
+{
+  "description": "",
+  "enum": [
+    "closed",
+    "common"
+  ],
+  "type": "string",
+  "x-enum-descriptions": [
+    "Closed",
+    "Common"
+  ],
+  "x-enumNames": [
+    "Closed",
+    "Common"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "description": "",
+  "enum": [
+    "card",
+    "parsec_qr",
+    "license_plate",
+    "test_card",
+    "bsk_mm",
+    "social_card",
+    "troyka",
+    "personnel_number",
+    "parsec_qr_next"
+  ],
+  "type": "string",
+  "x-enum-descriptions": [
+    "Card",
+    "ParsecQr",
+    "LicensePlate",
+    "TestCard",
+    "BSKMM",
+    "SocialCard",
+    "Troyka",
+    "PersonnelNumber",
+    "ParsecQrNext"
+  ],
+  "x-enumNames": [
+    "карта",
+    "Parsec QR",
+    "регистрационный номер ТС",
+    "тестовая карта",
+    "бесконтактная карта",
+    "социальная карта",
+    "тройка",
+    "персональный номер",
+    "Parsec QR Next"
+  ]
+}

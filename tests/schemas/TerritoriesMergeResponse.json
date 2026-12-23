@@ -1,0 +1,33 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "merge_conflicts": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./MergeConflict.json"
+          },
+          "title": "MergeConflicts",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "MergeConflicts"
+    },
+    "message": {
+      "anyOf": [
+        {
+          "title": "Message",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Message"
+    }
+  },
+  "type": "object"
+}

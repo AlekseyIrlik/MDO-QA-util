@@ -1,0 +1,46 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "access_schedule": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./AccessSchedule.json"
+            }
+          ],
+          "title": "AccessSchedule"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "AccessSchedule"
+    },
+    "rules": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./GeneralizedRules.json"
+            }
+          ],
+          "title": "Rules"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Rules"
+    },
+    "territory": {
+      "$ref": "./TerritoryDigestDto.json",
+      "description": "Territory",
+      "title": "Territory"
+    }
+  },
+  "required": [
+    "territory"
+  ],
+  "type": "object"
+}

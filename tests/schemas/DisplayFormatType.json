@@ -1,0 +1,16 @@
+{
+  "description": "",
+  "enum": [
+    "code",
+    "text"
+  ],
+  "type": "string",
+  "x-enum-descriptions": [
+    "Code",
+    "Text"
+  ],
+  "x-enumNames": [
+    "Code",
+    "Text"
+  ]
+}

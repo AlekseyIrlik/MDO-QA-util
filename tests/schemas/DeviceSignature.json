@@ -1,0 +1,59 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "Model": {
+      "anyOf": [
+        {
+          "title": "Model",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Model"
+    },
+    "ModelSignature": {
+      "$ref": "./DeviceSignature.json",
+      "description": "ModelSignature",
+      "title": "ModelSignature"
+    },
+    "Serial": {
+      "anyOf": [
+        {
+          "title": "Serial",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Serial"
+    },
+    "Vendor": {
+      "anyOf": [
+        {
+          "title": "Vendor",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Vendor"
+    },
+    "Version": {
+      "anyOf": [
+        {
+          "title": "Version",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Version"
+    }
+  },
+  "type": "object"
+}

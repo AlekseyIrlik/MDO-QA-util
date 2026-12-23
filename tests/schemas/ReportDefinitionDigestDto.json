@@ -1,0 +1,60 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "categories": {
+      "description": "Categories",
+      "items": {
+        "$ref": "./KeyValuePairOfStringAndLocalizedString.json"
+      },
+      "title": "Categories",
+      "type": "array"
+    },
+    "created_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "CreatedAt",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CreatedAt"
+    },
+    "created_by": {
+      "$ref": "./UserPrincipalDigestDto.json",
+      "description": "CreatedBy",
+      "title": "CreatedBy"
+    },
+    "description": {
+      "description": "Description",
+      "title": "Description",
+      "type": "string"
+    },
+    "id": {
+      "description": "ID",
+      "title": "ID",
+      "type": "string"
+    },
+    "template_name": {
+      "description": "TemplateName",
+      "title": "TemplateName",
+      "type": "string"
+    },
+    "title": {
+      "description": "Title",
+      "title": "Title",
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "created_by",
+    "template_name",
+    "title",
+    "description",
+    "categories"
+  ],
+  "type": "object"
+}

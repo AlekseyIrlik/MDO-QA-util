@@ -1,0 +1,13 @@
+name: получить шаблоны отчетов
+method: POST
+endpoint: /system/report/report_templates_get
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  names:
+    - ${NAMES_ITEM}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/ReportTemplatesGetResponse.json

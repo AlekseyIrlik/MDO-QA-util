@@ -1,0 +1,18 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "pin": {
+      "anyOf": [
+        {
+          "title": "Pin",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Pin"
+    }
+  },
+  "type": "object"
+}

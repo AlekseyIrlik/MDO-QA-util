@@ -1,0 +1,5 @@
+{
+  "description": "период времени в формате ISO8601",
+  "example": "PT2H3M15.5S",
+  "type": "string"
+}

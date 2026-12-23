@@ -1,0 +1,9 @@
+name: получить конфигурацию
+method: POST
+endpoint: /permission/access_profile/configuration_get
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/AccessProfilesConfigurationGetResponse.json

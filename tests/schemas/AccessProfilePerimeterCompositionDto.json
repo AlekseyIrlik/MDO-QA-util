@@ -1,0 +1,58 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "access_profile": {
+      "$ref": "./AccessProfileDigestDto.json",
+      "description": "AccessProfile",
+      "title": "AccessProfile"
+    },
+    "access_schedule": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./AccessScheduleDigestDto.json"
+            }
+          ],
+          "title": "AccessSchedule"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "AccessSchedule"
+    },
+    "id": {
+      "description": "Id",
+      "title": "Id",
+      "type": "string"
+    },
+    "perimeter": {
+      "$ref": "./PerimeterDigestDto.json",
+      "description": "Perimeter",
+      "title": "Perimeter"
+    },
+    "rules": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./AccessProfilePerimeterRules.json"
+            }
+          ],
+          "title": "Rules"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Rules"
+    }
+  },
+  "required": [
+    "id",
+    "access_profile",
+    "perimeter"
+  ],
+  "type": "object"
+}

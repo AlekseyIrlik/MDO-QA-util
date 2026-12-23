@@ -1,0 +1,16 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "Key": {
+      "$ref": "./PermissionType.json",
+      "description": "Key",
+      "title": "Key"
+    },
+    "Value": {
+      "$ref": "./PermissionActionType.json",
+      "description": "Value",
+      "title": "Value"
+    }
+  },
+  "type": "object"
+}

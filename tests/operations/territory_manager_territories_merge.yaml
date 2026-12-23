@@ -1,0 +1,12 @@
+name: слить территории
+method: POST
+endpoint: /scheme/territory/territories_merge
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  main_id: ${MAIN_ID}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/TerritoriesMergeResponse.json

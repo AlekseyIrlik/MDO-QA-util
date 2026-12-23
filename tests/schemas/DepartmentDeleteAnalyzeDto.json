@@ -1,0 +1,18 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "departments_count": {
+      "description": "DepartmentsCount",
+      "format": "int32",
+      "title": "DepartmentsCount",
+      "type": "integer"
+    },
+    "subjects_count": {
+      "description": "SubjectsCount",
+      "format": "int32",
+      "title": "SubjectsCount",
+      "type": "integer"
+    }
+  },
+  "type": "object"
+}

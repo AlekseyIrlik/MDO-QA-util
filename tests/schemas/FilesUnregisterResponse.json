@@ -1,0 +1,21 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "items": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./FileDto.json"
+          },
+          "title": "элементы",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "список элементов"
+    }
+  },
+  "type": "object"
+}

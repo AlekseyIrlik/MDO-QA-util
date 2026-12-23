@@ -1,0 +1,42 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "node_name": {
+      "anyOf": [
+        {
+          "title": "название узла",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "имя узла"
+    },
+    "path": {
+      "anyOf": [
+        {
+          "title": "путь",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "путь физического расположения файла, как UNC"
+    },
+    "uris": {
+      "description": "список унифицированных идентификаторов ресурсов",
+      "items": {
+        "format": "uri",
+        "type": "string"
+      },
+      "title": "список унифицированных идентификаторов ресурсов",
+      "type": "array"
+    }
+  },
+  "required": [
+    "uris"
+  ],
+  "type": "object"
+}

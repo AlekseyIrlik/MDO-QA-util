@@ -1,0 +1,15 @@
+name: объединить территории
+method: POST
+endpoint: /scheme/territory/territories_connect
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  access_points_ids:
+    - ${ACCESS_POINTS_IDS_ITEM}
+  first_territory_id: ${FIRST_TERRITORY_ID}
+  second_territory_id: ${SECOND_TERRITORY_ID}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/TerritoriesConnectResponse.json

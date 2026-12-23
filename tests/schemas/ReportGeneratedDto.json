@@ -1,0 +1,49 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "file": {
+      "$ref": "./FileDto.json",
+      "description": "File",
+      "title": "File"
+    },
+    "job_id": {
+      "description": "JobID",
+      "title": "JobID",
+      "type": "string"
+    },
+    "output_parameters": {
+      "$ref": "./ReportOutputParametersDto.json",
+      "description": "OutputParameters",
+      "title": "OutputParameters"
+    },
+    "parameters": {
+      "anyOf": [
+        {
+          "title": "Parameters"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Parameters"
+    },
+    "template_name": {
+      "description": "TemplateName",
+      "title": "TemplateName",
+      "type": "string"
+    },
+    "title": {
+      "description": "Title",
+      "title": "Title",
+      "type": "string"
+    }
+  },
+  "required": [
+    "template_name",
+    "output_parameters",
+    "job_id",
+    "title",
+    "file"
+  ],
+  "type": "object"
+}

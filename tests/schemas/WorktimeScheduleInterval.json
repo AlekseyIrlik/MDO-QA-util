@@ -1,0 +1,37 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "duration": {
+      "$ref": "./TimeSpan.json",
+      "description": "Duration",
+      "title": "Duration"
+    },
+    "interval_type": {
+      "$ref": "./ShiftIntervalType.json",
+      "description": "IntervalType",
+      "title": "IntervalType"
+    },
+    "time_shift": {
+      "$ref": "./TimeSpan.json",
+      "description": "TimeShift",
+      "title": "TimeShift"
+    },
+    "worktime_usage_id": {
+      "anyOf": [
+        {
+          "title": "WorktimeUsageId",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "WorktimeUsageId"
+    }
+  },
+  "required": [
+    "time_shift",
+    "duration"
+  ],
+  "type": "object"
+}

@@ -1,0 +1,34 @@
+{
+  "description": "",
+  "enum": [
+    "undefined",
+    "ok",
+    "alternative",
+    "disconnected",
+    "disabled",
+    "warning",
+    "error",
+    "alarm"
+  ],
+  "type": "string",
+  "x-enum-descriptions": [
+    "Undefined",
+    "Ok",
+    "Alternative",
+    "Disconnected",
+    "Disabled",
+    "Warning",
+    "Error",
+    "Alarm"
+  ],
+  "x-enumNames": [
+    "не определено",
+    "норма",
+    "альтернативная норма",
+    "нет связи",
+    "выключено",
+    "требуется внимание",
+    "ошибка",
+    "тревога"
+  ]
+}

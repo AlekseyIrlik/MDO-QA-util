@@ -1,0 +1,354 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "can_delete": {
+      "anyOf": [
+        {
+          "title": "CanDelete",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CanDelete"
+    },
+    "can_write": {
+      "anyOf": [
+        {
+          "title": "CanWrite",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CanWrite"
+    },
+    "categories": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./KeyValuePairOfStringAndLocalizedString.json"
+          },
+          "title": "Categories",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Categories"
+    },
+    "configuration": {
+      "anyOf": [
+        {
+          "title": "Configuration"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Configuration"
+    },
+    "configuration_schema": {
+      "anyOf": [
+        {
+          "title": "ConfigurationSchema"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ConfigurationSchema"
+    },
+    "connected_territories": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./ConnectedTerritoriesDto.json"
+            }
+          ],
+          "title": "ConnectedTerritories"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ConnectedTerritories"
+    },
+    "correlation_data": {
+      "anyOf": [
+        {
+          "title": "CorrelationData"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CorrelationData"
+    },
+    "created_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "CreatedAt",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CreatedAt"
+    },
+    "created_by": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./UserPrincipalDigestDto.json"
+            }
+          ],
+          "title": "CreatedBy"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CreatedBy"
+    },
+    "data": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./DataItem.json"
+          },
+          "title": "Data",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Data"
+    },
+    "deleted_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "DeletedAt",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "DeletedAt"
+    },
+    "deleted_by": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./UserPrincipalDigestDto.json"
+            }
+          ],
+          "title": "DeletedBy"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "DeletedBy"
+    },
+    "deletion_time": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "DeletionTime",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "DeletionTime"
+    },
+    "description": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./LocalizedString.json"
+            }
+          ],
+          "title": "Description"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Description"
+    },
+    "device": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./DeviceDigestDto.json"
+            }
+          ],
+          "title": "Device"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Device"
+    },
+    "enabled": {
+      "description": "Enabled",
+      "title": "Enabled",
+      "type": "boolean"
+    },
+    "endpoint": {
+      "$ref": "./EndpointSignature.json",
+      "description": "Endpoint",
+      "title": "Endpoint"
+    },
+    "id": {
+      "anyOf": [
+        {
+          "title": "Id",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Id"
+    },
+    "modified_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "ModifiedAt",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ModifiedAt"
+    },
+    "modified_by": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./UserPrincipalDigestDto.json"
+            }
+          ],
+          "title": "ModifiedBy"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ModifiedBy"
+    },
+    "name": {
+      "anyOf": [
+        {
+          "title": "Name",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Name"
+    },
+    "node": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./NodeDigestDto.json"
+            }
+          ],
+          "title": "Node"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Node"
+    },
+    "provider_endpoint": {
+      "$ref": "./EndpointSignature.json",
+      "description": "ProviderEndpoint",
+      "title": "ProviderEndpoint"
+    },
+    "registered_at": {
+      "description": "RegisteredAt",
+      "format": "date-time",
+      "title": "RegisteredAt",
+      "type": "string"
+    },
+    "registered_by": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./UserPrincipalDigestDto.json"
+            }
+          ],
+          "title": "RegisteredBy"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "RegisteredBy"
+    },
+    "tags": {
+      "anyOf": [
+        {
+          "items": {
+            "type": "string"
+          },
+          "title": "Tags",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Tags"
+    },
+    "title": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./LocalizedString.json"
+            }
+          ],
+          "title": "Title"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Title"
+    },
+    "type": {
+      "$ref": "./AccessPointType.json",
+      "description": "Type",
+      "title": "Type"
+    }
+  },
+  "type": "object"
+}

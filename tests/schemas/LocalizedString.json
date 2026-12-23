@@ -1,0 +1,36 @@
+{
+  "additionalProperties": false,
+  "description": "строка с возможностью локализации",
+  "oneOf": [
+    {
+      "additionalProperties": false,
+      "description": "локализованная строка",
+      "example": {
+        "iv": "language neutral value",
+        "ru": "локализованное значение"
+      },
+      "properties": {
+        "iv": {
+          "title": "значение на языке по умолчанию",
+          "type": "string"
+        },
+        "ru": {
+          "title": "значение на русском языке",
+          "type": "string"
+        }
+      },
+      "required": [
+        "iv",
+        "ru"
+      ],
+      "title": "localized string",
+      "type": "object"
+    },
+    {
+      "description": "не локализуемая строка",
+      "example": "не требует локализации",
+      "title": "non-localized string",
+      "type": "string"
+    }
+  ]
+}

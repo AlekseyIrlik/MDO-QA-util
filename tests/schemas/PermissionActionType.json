@@ -1,0 +1,22 @@
+{
+  "description": "",
+  "enum": [
+    "none",
+    "read",
+    "write",
+    "full"
+  ],
+  "type": "string",
+  "x-enum-descriptions": [
+    "None",
+    "Read",
+    "Write",
+    "Full"
+  ],
+  "x-enumNames": [
+    "нет доступа",
+    "только просмотр",
+    "создание и редактирование",
+    "полный доступ"
+  ]
+}

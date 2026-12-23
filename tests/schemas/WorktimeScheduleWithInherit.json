@@ -1,0 +1,38 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "inherited_from": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./DepartmentDigestDto.json"
+            }
+          ],
+          "title": "InheritedFrom"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "InheritedFrom"
+    },
+    "worktime_schedule": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./WorktimeScheduleDto.json"
+            }
+          ],
+          "title": "WorktimeSchedule"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "WorktimeSchedule"
+    }
+  },
+  "type": "object"
+}

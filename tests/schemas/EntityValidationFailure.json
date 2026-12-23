@@ -1,0 +1,46 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "attempted_value": {
+      "anyOf": [
+        {
+          "title": "AttemptedValue"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "AttemptedValue"
+    },
+    "error_message": {
+      "anyOf": [
+        {
+          "title": "ErrorMessage",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ErrorMessage"
+    },
+    "property_name": {
+      "anyOf": [
+        {
+          "title": "PropertyName",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "PropertyName"
+    },
+    "severity": {
+      "$ref": "./SeverityType.json",
+      "description": "Severity",
+      "title": "Severity"
+    }
+  },
+  "type": "object"
+}

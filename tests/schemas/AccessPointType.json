@@ -1,0 +1,22 @@
+{
+  "description": "",
+  "enum": [
+    "undefined",
+    "door",
+    "turnstile",
+    "gateway"
+  ],
+  "type": "string",
+  "x-enum-descriptions": [
+    "Undefined",
+    "Door",
+    "Turnstile",
+    "Gateway"
+  ],
+  "x-enumNames": [
+    "не определено",
+    "дверь",
+    "турникет",
+    "шлюз"
+  ]
+}

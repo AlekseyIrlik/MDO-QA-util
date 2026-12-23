@@ -1,0 +1,172 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "can_delete": {
+      "anyOf": [
+        {
+          "title": "возможность удалять",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "свойство, определяющее возможность удалять файл"
+    },
+    "can_write": {
+      "anyOf": [
+        {
+          "title": "возможность записывать",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "свойство, определяющее возможность записывать файл"
+    },
+    "categories": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./KeyValuePairOfStringAndLocalizedString.json"
+          },
+          "title": "связанные категории",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "произвольный набор связанных категорий"
+    },
+    "correlation_data": {
+      "anyOf": [
+        {
+          "title": "дополнительные данные"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "любые произвольные связанные данные"
+    },
+    "description": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./LocalizedString.json"
+            }
+          ],
+          "title": "описание"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "описание файла"
+    },
+    "expires_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "доступен до",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "метка времени, после которой файл будет автоматически снят с регистрации и удален. имеет приоритет перед Ttl"
+    },
+    "link": {
+      "$ref": "./FileLinkDto.json",
+      "description": "фрагмент текста, являющийся указателем на файл",
+      "title": "ссылка"
+    },
+    "metadata": {
+      "$ref": "./FileMetadata.json",
+      "description": "дополнительная информация о файле",
+      "title": "метаданные"
+    },
+    "name": {
+      "description": "уникальный идентификатор файла",
+      "title": "уникальный идентификатор",
+      "type": "string"
+    },
+    "registered_at": {
+      "description": "метка времени регистрации файла",
+      "format": "date-time",
+      "title": "зарегистрирован",
+      "type": "string"
+    },
+    "registered_by": {
+      "$ref": "./UserPrincipalDigestDto.json",
+      "description": "информация о пользователе системы, кем был зарегистрирован файл",
+      "title": "кем зарегистрирован"
+    },
+    "tags": {
+      "anyOf": [
+        {
+          "items": {
+            "type": "string"
+          },
+          "title": "метки",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Пользовательские метки файла"
+    },
+    "title": {
+      "anyOf": [
+        {
+          "title": "название",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "отображаемое название файла"
+    },
+    "traits": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./FileTraits.json"
+            }
+          ],
+          "title": "характеристрики"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "характеристики и свойства файла"
+    },
+    "virtual_directory": {
+      "anyOf": [
+        {
+          "title": "путь",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "виртуальные директории"
+    }
+  },
+  "required": [
+    "name",
+    "registered_by",
+    "metadata",
+    "link"
+  ],
+  "type": "object"
+}

@@ -1,0 +1,13 @@
+name: сгенерировать пин коды
+method: POST
+endpoint: /organization/identifier/identifiers_pins_generate
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  items:
+    - code: ${CODE}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/IdentifiersPinsGenerateResponse.json

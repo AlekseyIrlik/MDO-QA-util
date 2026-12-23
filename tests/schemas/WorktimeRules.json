@@ -1,0 +1,102 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "acceptable_absence_time": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./TimeSpan.json"
+            }
+          ],
+          "title": "AcceptableAbsenceTime"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "AcceptableAbsenceTime"
+    },
+    "acceptable_early_exit_time": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./TimeSpan.json"
+            }
+          ],
+          "title": "AcceptableEarlyExitTime"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "AcceptableEarlyExitTime"
+    },
+    "acceptable_late_time": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./TimeSpan.json"
+            }
+          ],
+          "title": "AcceptableLateTime"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "AcceptableLateTime"
+    },
+    "weekend_work_time_limit": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./TimeSpan.json"
+            }
+          ],
+          "title": "WeekendWorkTimeLimit"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "WeekendWorkTimeLimit"
+    },
+    "worktime_after_shift": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./TimeSpan.json"
+            }
+          ],
+          "title": "WorktimeAfterShift"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "WorktimeAfterShift"
+    },
+    "worktime_before_shift": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./TimeSpan.json"
+            }
+          ],
+          "title": "WorktimeBeforeShift"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "WorktimeBeforeShift"
+    }
+  },
+  "type": "object"
+}

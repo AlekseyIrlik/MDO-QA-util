@@ -1,0 +1,21 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "ids": {
+      "anyOf": [
+        {
+          "items": {
+            "type": "string"
+          },
+          "title": "набор уникальных идентификаторов",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "свойство, отображающее набор уникальных идентификаторов"
+    }
+  },
+  "type": "object"
+}

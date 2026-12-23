@@ -1,0 +1,50 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "entry_settings": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./PerimeterAccessSettings.json"
+            }
+          ],
+          "title": "EntrySettings"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "EntrySettings"
+    },
+    "exit_settings": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./PerimeterAccessSettings.json"
+            }
+          ],
+          "title": "ExitSettings"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ExitSettings"
+    },
+    "is_antipassback": {
+      "anyOf": [
+        {
+          "title": "IsAntipassback",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "IsAntipassback"
+    }
+  },
+  "type": "object"
+}

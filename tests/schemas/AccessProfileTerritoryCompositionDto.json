@@ -1,0 +1,58 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "access_profile": {
+      "$ref": "./AccessProfileDigestDto.json",
+      "description": "AccessProfile",
+      "title": "AccessProfile"
+    },
+    "access_schedule": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./AccessScheduleDigestDto.json"
+            }
+          ],
+          "title": "AccessSchedule"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "AccessSchedule"
+    },
+    "id": {
+      "description": "Id",
+      "title": "Id",
+      "type": "string"
+    },
+    "rules": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./AccessProfileTerritoryRules.json"
+            }
+          ],
+          "title": "Rules"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Rules"
+    },
+    "territory": {
+      "$ref": "./TerritoryDigestDto.json",
+      "description": "Territory",
+      "title": "Territory"
+    }
+  },
+  "required": [
+    "id",
+    "access_profile",
+    "territory"
+  ],
+  "type": "object"
+}

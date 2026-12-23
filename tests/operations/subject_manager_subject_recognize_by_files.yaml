@@ -1,0 +1,19 @@
+name: распознает поля субъектов из файлов
+method: POST
+endpoint: /organization/subject/subject_recognize_by_files
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  items:
+    - device_endpoint: ${DEVICE_ENDPOINT}
+      recognize_file:
+        file_link:
+          uris:
+            - ${URIS_ITEM}
+      subject_type:
+        id: ${ID}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/SubjectRecognizeByFilesResponse.json

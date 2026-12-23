@@ -1,0 +1,11 @@
+name: изменить порядок следования типов субъектов
+method: POST
+endpoint: /organization/subject_type/subject_types_order_set
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body: {}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/SubjectTypesOrderSetResponse.json

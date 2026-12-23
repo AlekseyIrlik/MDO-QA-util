@@ -1,0 +1,85 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "apb_state": {
+      "$ref": "./ApbStateType.json",
+      "description": "ApbState",
+      "title": "ApbState"
+    },
+    "full_name": {
+      "anyOf": [
+        {
+          "title": "FullName",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "FullName"
+    },
+    "id": {
+      "anyOf": [
+        {
+          "title": "Id",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Id"
+    },
+    "perimeter_entry_timestamp": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "PerimeterEntryTimestamp",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "PerimeterEntryTimestamp"
+    },
+    "territory_entry_timestamp": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "TerritoryEntryTimestamp",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "TerritoryEntryTimestamp"
+    },
+    "territory_id": {
+      "anyOf": [
+        {
+          "title": "TerritoryId",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "TerritoryId"
+    },
+    "territory_title": {
+      "anyOf": [
+        {
+          "title": "TerritoryTitle",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "TerritoryTitle"
+    }
+  },
+  "type": "object"
+}

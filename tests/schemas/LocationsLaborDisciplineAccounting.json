@@ -1,0 +1,38 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "perimeters": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./EntityIDsOfString.json"
+            }
+          ],
+          "title": "Perimeters"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Perimeters"
+    },
+    "territories": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./EntityIDsOfString.json"
+            }
+          ],
+          "title": "Territories"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Territories"
+    }
+  },
+  "type": "object"
+}

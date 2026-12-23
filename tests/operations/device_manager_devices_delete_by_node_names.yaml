@@ -1,0 +1,13 @@
+name: удалить устройства по наименованиям узлов кластера
+method: POST
+endpoint: /scheme/device/devices_delete_by_node_names
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  node_names:
+    - ${NODE_NAMES_ITEM}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/DevicesDeleteByNodeNamesResponse.json

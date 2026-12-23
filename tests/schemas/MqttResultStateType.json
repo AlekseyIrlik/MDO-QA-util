@@ -1,0 +1,34 @@
+{
+  "description": "",
+  "enum": [
+    "undefined",
+    "ok",
+    "error",
+    "unauthorized",
+    "forbidden",
+    "timeout",
+    "rejected",
+    "internal_error"
+  ],
+  "type": "string",
+  "x-enum-descriptions": [
+    "Undefined",
+    "Ok",
+    "Error",
+    "Unauthorized",
+    "Forbidden",
+    "Timeout",
+    "Rejected",
+    "InternalError"
+  ],
+  "x-enumNames": [
+    "Undefined",
+    "успешно",
+    "некорректный запрос",
+    "не авторизовано",
+    "запрещено",
+    "истекло время ожидания запроса",
+    "запрос отклонен",
+    "внутренняя ошибка сервера"
+  ]
+}

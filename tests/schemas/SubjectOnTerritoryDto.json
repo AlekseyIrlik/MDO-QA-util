@@ -1,0 +1,350 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "access_profiles": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./OrderedAccessProfileDto.json"
+          },
+          "title": "AccessProfiles",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "AccessProfiles"
+    },
+    "can_delete": {
+      "anyOf": [
+        {
+          "title": "CanDelete",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CanDelete"
+    },
+    "can_write": {
+      "anyOf": [
+        {
+          "title": "CanWrite",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CanWrite"
+    },
+    "created_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "CreatedAt",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CreatedAt"
+    },
+    "created_by": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./UserPrincipalDigestDto.json"
+            }
+          ],
+          "title": "CreatedBy"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CreatedBy"
+    },
+    "custom_fields": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./CustomFieldsValueDto.json"
+            }
+          ],
+          "title": "CustomFields"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CustomFields"
+    },
+    "custom_fields_schema": {
+      "anyOf": [
+        {
+          "title": "CustomFieldsSchema"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CustomFieldsSchema"
+    },
+    "deleted_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "DeletedAt",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "DeletedAt"
+    },
+    "deleted_by": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./UserPrincipalDigestDto.json"
+            }
+          ],
+          "title": "DeletedBy"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "DeletedBy"
+    },
+    "deletion_time": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "DeletionTime",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "DeletionTime"
+    },
+    "department": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./DepartmentDigestDto.json"
+            }
+          ],
+          "title": "Department"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Department"
+    },
+    "id": {
+      "description": "Id",
+      "title": "Id",
+      "type": "string"
+    },
+    "is_active": {
+      "description": "IsActive",
+      "title": "IsActive",
+      "type": "boolean"
+    },
+    "is_operator": {
+      "description": "IsOperator",
+      "title": "IsOperator",
+      "type": "boolean"
+    },
+    "modified_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "ModifiedAt",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ModifiedAt"
+    },
+    "modified_by": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./UserPrincipalDigestDto.json"
+            }
+          ],
+          "title": "ModifiedBy"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ModifiedBy"
+    },
+    "owner_of_territories": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./TerritoryDigestDto.json"
+          },
+          "title": "OwnerOfTerritories",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "OwnerOfTerritories"
+    },
+    "photo": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./PhotoDto.json"
+            }
+          ],
+          "title": "Photo"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Photo"
+    },
+    "state": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./SubjectStateDto.json"
+            }
+          ],
+          "title": "State"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "State"
+    },
+    "tags": {
+      "anyOf": [
+        {
+          "items": {
+            "type": "string"
+          },
+          "title": "Tags",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Tags"
+    },
+    "territory": {
+      "$ref": "./TerritoryDigestDto.json",
+      "description": "Territory",
+      "title": "Territory"
+    },
+    "title": {
+      "anyOf": [
+        {
+          "title": "Title",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Title"
+    },
+    "type": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./SubjectTypeDigestDto.json"
+            }
+          ],
+          "title": "Type"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Type"
+    },
+    "workplace": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./LocationsLaborDisciplineAccountingDto.json"
+            }
+          ],
+          "title": "Workplace"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Workplace"
+    },
+    "workspace": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./LocationsLaborDisciplineAccountingDto.json"
+            }
+          ],
+          "title": "Workspace"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Workspace"
+    },
+    "worktime_schedule": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./WorktimeScheduleDigestDto.json"
+            }
+          ],
+          "title": "WorktimeSchedule"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "WorktimeSchedule"
+    }
+  },
+  "required": [
+    "id",
+    "territory"
+  ],
+  "type": "object"
+}

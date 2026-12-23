@@ -1,0 +1,19 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "body": {
+      "anyOf": [
+        {
+          "format": "byte",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Body",
+      "title": "Body"
+    }
+  },
+  "type": "object"
+}

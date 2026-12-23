@@ -1,0 +1,64 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "access_type": {
+      "anyOf": [
+        {
+          "$ref": "./AccessType.json",
+          "x-enum-descriptions": [
+            "Closed",
+            "Common"
+          ],
+          "x-enumNames": [
+            "Closed",
+            "Common"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "AccessType",
+      "title": "AccessType"
+    },
+    "is_antipassback": {
+      "anyOf": [
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "IsAntiPassBack",
+      "title": "IsAntiPassBack"
+    },
+    "max_num_of_people_on_territory": {
+      "anyOf": [
+        {
+          "format": "int32",
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "MaxNumOfPeopleOnTerritory",
+      "title": "MaxNumOfPeopleOnTerritory"
+    },
+    "min_num_of_people_on_territory": {
+      "anyOf": [
+        {
+          "format": "int32",
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "MinNumOfPeopleOnTerritory",
+      "title": "MinNumOfPeopleOnTerritory"
+    }
+  },
+  "type": "object"
+}

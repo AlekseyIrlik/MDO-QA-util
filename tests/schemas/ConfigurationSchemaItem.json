@@ -1,0 +1,45 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "name": {
+      "anyOf": [
+        {
+          "title": "Name",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Name"
+    },
+    "schema": {
+      "anyOf": [
+        {
+          "title": "Schema"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Schema"
+    },
+    "title": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./LocalizedString.json"
+            }
+          ],
+          "title": "Title"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Title"
+    }
+  },
+  "type": "object"
+}

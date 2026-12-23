@@ -1,0 +1,84 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "deleted_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "когда удалено",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "дата и время момента удаления пользователя"
+    },
+    "group_id": {
+      "anyOf": [
+        {
+          "title": "идентификатор группы",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "уникальный идентификатор группы"
+    },
+    "id": {
+      "anyOf": [
+        {
+          "title": "идентификатор",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "уникальный идентификатор"
+    },
+    "name": {
+      "anyOf": [
+        {
+          "title": "уникальный идентификатор",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "уникальный идентификатор пользователя"
+    },
+    "subject_id": {
+      "anyOf": [
+        {
+          "title": "идентификатор субъекта",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "уникальный идентификатор субъекта"
+    },
+    "system": {
+      "description": "индикатор того, что пользователь является системным пользователем",
+      "title": "является системным",
+      "type": "boolean"
+    },
+    "title": {
+      "anyOf": [
+        {
+          "title": "название",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "отображаемое название пользователя"
+    }
+  },
+  "type": "object"
+}

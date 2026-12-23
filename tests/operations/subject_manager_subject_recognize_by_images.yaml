@@ -1,0 +1,17 @@
+name: распознает субъектов на фотографиях
+method: POST
+endpoint: /organization/subject/subject_recognize_by_images
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  items:
+    - device_endpoint: ${DEVICE_ENDPOINT}
+      recognize_image:
+        image: ${IMAGE}
+      subject_type:
+        id: ${ID}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/SubjectRecognizeByImagesResponse.json

@@ -1,0 +1,296 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "blocked_until_date": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "BlockedUntil",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "BlockedUntil"
+    },
+    "can_delete": {
+      "anyOf": [
+        {
+          "title": "CanDelete",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CanDelete"
+    },
+    "can_write": {
+      "anyOf": [
+        {
+          "title": "CanWrite",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CanWrite"
+    },
+    "created_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "CreatedAt",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CreatedAt"
+    },
+    "created_by": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./UserPrincipalDigestDto.json"
+            }
+          ],
+          "title": "CreatedBy"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CreatedBy"
+    },
+    "deleted_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "DeletedAt",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "DeletedAt"
+    },
+    "deleted_by": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./UserPrincipalDigestDto.json"
+            }
+          ],
+          "title": "DeletedBy"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "DeletedBy"
+    },
+    "deletion_time": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "DeletionTime",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "DeletionTime"
+    },
+    "enabled": {
+      "anyOf": [
+        {
+          "title": "Enabled",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Enabled"
+    },
+    "endpoint": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./EndpointSignature.json"
+            }
+          ],
+          "title": "Endpoint"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Endpoint"
+    },
+    "general_state": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./GeneralStateType.json"
+            }
+          ],
+          "title": "GeneralState"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "GeneralState"
+    },
+    "id": {
+      "anyOf": [
+        {
+          "title": "Id",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Id"
+    },
+    "last_login_date": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "LastLoginAt",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "LastLoginAt"
+    },
+    "login": {
+      "anyOf": [
+        {
+          "title": "Login",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Login"
+    },
+    "modified_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "ModifiedAt",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ModifiedAt"
+    },
+    "modified_by": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./UserPrincipalDigestDto.json"
+            }
+          ],
+          "title": "ModifiedBy"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ModifiedBy"
+    },
+    "operator_group": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./OperatorGroupDigestDto.json"
+            }
+          ],
+          "title": "OperatorGroup"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "OperatorGroup"
+    },
+    "password_change_required": {
+      "anyOf": [
+        {
+          "title": "PasswordChangeRequired",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "PasswordChangeRequired"
+    },
+    "password_changed_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "PasswordChangedAt",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "PasswordChangedAt"
+    },
+    "subject": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./SubjectDigestDto.json"
+            }
+          ],
+          "title": "Subject"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Subject"
+    },
+    "tags": {
+      "anyOf": [
+        {
+          "items": {
+            "type": "string"
+          },
+          "title": "Tags",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Tags"
+    }
+  },
+  "type": "object"
+}

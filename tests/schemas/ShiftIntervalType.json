@@ -1,0 +1,25 @@
+{
+  "description": "",
+  "enum": [
+    "free",
+    "worktime",
+    "nightshift",
+    "break",
+    "remote_work"
+  ],
+  "type": "string",
+  "x-enum-descriptions": [
+    "Free",
+    "Worktime",
+    "NightShift",
+    "Break",
+    "RemoteWork"
+  ],
+  "x-enumNames": [
+    "нерабочее время",
+    "рабочее время",
+    "ночная смена",
+    "перерыв",
+    "дистанционная работа"
+  ]
+}

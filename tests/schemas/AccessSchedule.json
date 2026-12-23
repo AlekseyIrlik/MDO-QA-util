@@ -1,0 +1,41 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "calendar_apply": {
+      "$ref": "./ProductionCalendarApplyType.json",
+      "description": "CalendarApply",
+      "title": "CalendarApply"
+    },
+    "cycles": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./AccessScheduleCycle.json"
+          },
+          "title": "Cycles",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Cycles"
+    },
+    "days": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./AccessScheduleDay.json"
+          },
+          "title": "Days",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Days"
+    }
+  },
+  "type": "object"
+}

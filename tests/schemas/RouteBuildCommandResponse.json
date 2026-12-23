@@ -1,0 +1,32 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "comments": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "route": {
+      "anyOf": [
+        {
+          "items": {
+            "format": "guid",
+            "type": "string"
+          },
+          "title": "Route",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Route"
+    }
+  },
+  "type": "object"
+}

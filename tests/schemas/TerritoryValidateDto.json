@@ -1,0 +1,69 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "base_attributes": {
+      "anyOf": [
+        {
+          "$ref": "./BaseTerritoryAttributesModifyDto.json"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "BaseTerritoryAttributes",
+      "title": "BaseTerritoryAttributes"
+    },
+    "description": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Description",
+      "title": "Description"
+    },
+    "id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Id",
+      "title": "Id"
+    },
+    "owners": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./EntityIDOfString.json"
+          },
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "TerritoryOwners",
+      "title": "TerritoryOwners"
+    },
+    "title": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Title",
+      "title": "Title"
+    }
+  },
+  "type": "object"
+}

@@ -1,0 +1,45 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "connected_at": {
+      "description": "ConnectedAt",
+      "format": "date-time",
+      "title": "ConnectedAt",
+      "type": "string"
+    },
+    "id": {
+      "description": "ID",
+      "title": "ID",
+      "type": "string"
+    },
+    "operator_id": {
+      "description": "OperatorID",
+      "title": "OperatorID",
+      "type": "string"
+    },
+    "remote_endpoint": {
+      "$ref": "./IPAddress.json",
+      "description": "RemoteEndpoint",
+      "title": "RemoteEndpoint"
+    },
+    "user_agent": {
+      "anyOf": [
+        {
+          "title": "UserAgent",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "UserAgent"
+    }
+  },
+  "required": [
+    "id",
+    "operator_id",
+    "remote_endpoint",
+    "connected_at"
+  ],
+  "type": "object"
+}

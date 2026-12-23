@@ -1,0 +1,28 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "access_profile": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./AccessProfileDigestDto.json"
+            }
+          ],
+          "title": "AccessProfile"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "AccessProfile"
+    },
+    "order": {
+      "description": "Order",
+      "format": "int32",
+      "title": "Order",
+      "type": "integer"
+    }
+  },
+  "type": "object"
+}

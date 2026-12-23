@@ -1,0 +1,14 @@
+name: создать расписания доступа
+method: POST
+endpoint: /permission/access_schedule/access_schedules_add
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  items:
+    - schedule: {}
+      title: ${TITLE}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/AccessSchedulesAddResponse.json

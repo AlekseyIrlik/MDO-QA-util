@@ -1,0 +1,24 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "count": {
+      "description": "Count",
+      "format": "int32",
+      "title": "Count",
+      "type": "integer"
+    },
+    "territory_id": {
+      "anyOf": [
+        {
+          "title": "TerritoryId",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "TerritoryId"
+    }
+  },
+  "type": "object"
+}

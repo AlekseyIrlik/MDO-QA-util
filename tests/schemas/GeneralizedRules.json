@@ -1,0 +1,96 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "alarm_remove": {
+      "default": false,
+      "description": "AlarmRemove",
+      "title": "AlarmRemove",
+      "type": "boolean"
+    },
+    "allow_access_by_one_factor": {
+      "default": false,
+      "description": "AllowAccessByOneFactor",
+      "title": "AllowAccessByOneFactor",
+      "type": "boolean"
+    },
+    "allow_access_on_antipassback": {
+      "default": false,
+      "description": "AllowAccessOnAntipassback",
+      "title": "AllowAccessOnAntipassback",
+      "type": "boolean"
+    },
+    "allow_access_when_blocked": {
+      "default": false,
+      "description": "AllowAccessWhenBlocked",
+      "title": "AllowAccessWhenBlocked",
+      "type": "boolean"
+    },
+    "allow_entry_out_of_schedule_access": {
+      "default": false,
+      "description": "AllowEntryOutOfScheduleAccess",
+      "title": "AllowEntryOutOfScheduleAccess",
+      "type": "boolean"
+    },
+    "allow_exit_out_of_schedule_access": {
+      "default": false,
+      "description": "AllowExitOutOfScheduleAccess",
+      "title": "AllowExitOutOfScheduleAccess",
+      "type": "boolean"
+    },
+    "allow_passage_between_not_adjacent_territories": {
+      "default": false,
+      "description": "AllowPassageBetweenNotAdjacentTerritories",
+      "title": "AllowPassageBetweenNotAdjacentTerritories",
+      "type": "boolean"
+    },
+    "allow_turning_off_sound_open_door": {
+      "default": false,
+      "description": "AllowTurningOffSoundOpenDoor",
+      "title": "AllowTurningOffSoundOpenDoor",
+      "type": "boolean"
+    },
+    "blocked": {
+      "default": false,
+      "description": "Blocked",
+      "title": "Blocked",
+      "type": "boolean"
+    },
+    "guard_control": {
+      "default": false,
+      "description": "GuardControl",
+      "title": "GuardControl",
+      "type": "boolean"
+    },
+    "ignore_hard_access": {
+      "default": true,
+      "description": "IgnoreHardAccess",
+      "title": "игнорировать жесткий доступ",
+      "type": "boolean"
+    },
+    "ignore_passage_timeout": {
+      "default": false,
+      "description": "IgnorePassageTimeout",
+      "title": "IgnorePassageTimeout",
+      "type": "boolean"
+    },
+    "is_maintainer": {
+      "default": false,
+      "description": "IsMaintainer",
+      "title": "IsMaintainer",
+      "type": "boolean"
+    },
+    "is_owner": {
+      "default": false,
+      "description": "IsOwner",
+      "title": "IsOwner",
+      "type": "boolean"
+    },
+    "withdraw_identifier": {
+      "default": false,
+      "description": "WithdrawIdentifier",
+      "title": "WithdrawIdentifier",
+      "type": "boolean"
+    }
+  },
+  "type": "object"
+}

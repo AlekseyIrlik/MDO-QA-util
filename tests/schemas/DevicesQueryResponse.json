@@ -1,0 +1,37 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "items": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./DeviceDto.json"
+          },
+          "title": "элементы",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "список элементов"
+    },
+    "paged_result": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./PagedResult.json"
+            }
+          ],
+          "title": "постраничный результат"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "результат запроса, разбитый на небольшие группы, страницы"
+    }
+  },
+  "type": "object"
+}

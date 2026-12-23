@@ -1,0 +1,17 @@
+name: добавить субъекты
+method: POST
+endpoint: /organization/subject/subjects_add
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  items:
+    - department:
+        id: ${ID}
+      title: ${TITLE}
+      type:
+        id: ${ID}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/SubjectsAddResponse.json

@@ -1,0 +1,14 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "item": {
+      "$ref": "./EffectiveAccessDto.json",
+      "description": "элемент",
+      "title": "элемент"
+    }
+  },
+  "required": [
+    "item"
+  ],
+  "type": "object"
+}

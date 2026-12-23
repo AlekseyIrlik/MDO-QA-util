@@ -1,0 +1,21 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "key": {
+      "$ref": "./IdentifierKey.json",
+      "description": "Key",
+      "title": "Key"
+    },
+    "qr": {
+      "description": "QR",
+      "format": "byte",
+      "title": "QR",
+      "type": "string"
+    }
+  },
+  "required": [
+    "key",
+    "qr"
+  ],
+  "type": "object"
+}

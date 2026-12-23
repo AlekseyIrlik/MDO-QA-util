@@ -1,0 +1,36 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "perimeters": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./PerimeterDigestDto.json"
+          },
+          "title": "Perimeters",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Perimeters"
+    },
+    "territories": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./TerritoryDigestDto.json"
+          },
+          "title": "Territories",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Territories"
+    }
+  },
+  "type": "object"
+}

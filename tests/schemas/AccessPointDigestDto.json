@@ -1,0 +1,86 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "can_delete": {
+      "anyOf": [
+        {
+          "title": "CanDelete",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CanDelete"
+    },
+    "can_write": {
+      "anyOf": [
+        {
+          "title": "CanWrite",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CanWrite"
+    },
+    "deletion_time": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "DeletionTime",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "DeletionTime"
+    },
+    "description": {
+      "anyOf": [
+        {
+          "title": "Description",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Description"
+    },
+    "enabled": {
+      "description": "Enabled",
+      "title": "Enabled",
+      "type": "boolean"
+    },
+    "endpoint": {
+      "$ref": "./EndpointSignature.json",
+      "description": "Endpoint",
+      "title": "Endpoint"
+    },
+    "id": {
+      "description": "Id",
+      "title": "Id",
+      "type": "string"
+    },
+    "title": {
+      "description": "Title",
+      "title": "Title",
+      "type": "string"
+    },
+    "type": {
+      "$ref": "./AccessPointType.json",
+      "description": "Type",
+      "title": "Type"
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "endpoint",
+    "type"
+  ],
+  "type": "object"
+}

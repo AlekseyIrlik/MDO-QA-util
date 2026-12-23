@@ -1,0 +1,34 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "access_delay": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./TimeSpan.json"
+            }
+          ],
+          "title": "AccessDelay"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "AccessDelay"
+    },
+    "only_adjacent": {
+      "anyOf": [
+        {
+          "title": "OnlyAdjacent",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "OnlyAdjacent"
+    }
+  },
+  "type": "object"
+}

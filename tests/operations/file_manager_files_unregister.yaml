@@ -1,0 +1,13 @@
+name: снять файлы с регистрации
+method: POST
+endpoint: /sys/files/files_unregister
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  names:
+    - ${NAMES_ITEM}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/FilesUnregisterResponse.json

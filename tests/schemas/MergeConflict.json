@@ -1,0 +1,54 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "access_point": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./EntityIDTitle.json"
+            }
+          ],
+          "title": "AccessPoint"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "AccessPoint"
+    },
+    "final_territory": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./EntityIDTitle.json"
+            }
+          ],
+          "title": "FinalTerritory"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "FinalTerritory"
+    },
+    "start_territory": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./EntityIDTitle.json"
+            }
+          ],
+          "title": "StartTerritory"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "StartTerritory"
+    }
+  },
+  "type": "object"
+}

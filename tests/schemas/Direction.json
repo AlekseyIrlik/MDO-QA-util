@@ -1,0 +1,16 @@
+{
+  "description": "",
+  "enum": [
+    "direction_0",
+    "direction_1"
+  ],
+  "type": "string",
+  "x-enum-descriptions": [
+    "Direction0",
+    "Direction1"
+  ],
+  "x-enumNames": [
+    "направление A",
+    "направление Б"
+  ]
+}

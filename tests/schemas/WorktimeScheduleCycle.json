@@ -1,0 +1,29 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "interval": {
+      "$ref": "./LocalDateInterval.json",
+      "description": "Interval",
+      "title": "Interval"
+    },
+    "shifts": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./WorktimeScheduleShift.json"
+          },
+          "title": "Shifts",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Shifts"
+    }
+  },
+  "required": [
+    "interval"
+  ],
+  "type": "object"
+}

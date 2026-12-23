@@ -1,0 +1,34 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "days": {
+      "anyOf": [
+        {
+          "items": {
+            "items": {
+              "$ref": "./LocalTimeInterval.json"
+            },
+            "type": "array"
+          },
+          "title": "Days",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Days"
+    },
+    "interval": {
+      "$ref": "./LocalDateInterval.json",
+      "description": "Interval",
+      "title": "Interval"
+    },
+    "type": {
+      "$ref": "./AccessScheduleCycleType.json",
+      "description": "Type",
+      "title": "Type"
+    }
+  },
+  "type": "object"
+}

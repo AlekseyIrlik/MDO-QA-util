@@ -1,0 +1,30 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "name": {
+      "description": "Name",
+      "title": "Name",
+      "type": "string"
+    },
+    "title": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./LocalizedString.json"
+            }
+          ],
+          "title": "Title"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Title"
+    }
+  },
+  "required": [
+    "name"
+  ],
+  "type": "object"
+}

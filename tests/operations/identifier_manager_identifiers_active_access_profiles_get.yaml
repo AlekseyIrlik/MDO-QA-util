@@ -1,0 +1,11 @@
+name: получить активные группы доступа
+method: POST
+endpoint: /organization/identifier/identifiers_active_access_profiles_get
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body: {}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/IdentifiersActiveAccessProfilesResponse.json

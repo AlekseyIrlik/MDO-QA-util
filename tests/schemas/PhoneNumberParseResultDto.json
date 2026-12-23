@@ -1,0 +1,78 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "formatted": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./PhoneNumberFormattedDto.json"
+            }
+          ],
+          "title": "Formatted"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Formatted"
+    },
+    "number": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./PhoneNumberDto.json"
+            }
+          ],
+          "title": "Number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Number"
+    },
+    "raw_input": {
+      "anyOf": [
+        {
+          "title": "RawInput",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "RawInput"
+    },
+    "region_default": {
+      "anyOf": [
+        {
+          "title": "RegionDefault",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "RegionDefault"
+    },
+    "validity": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./PhoneNumberValidityDto.json"
+            }
+          ],
+          "title": "Validity"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Validity"
+    }
+  },
+  "type": "object"
+}

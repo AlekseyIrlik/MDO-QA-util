@@ -1,0 +1,103 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "anyOf": [
+        {
+          "title": "ID",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ID"
+    },
+    "parent_id": {
+      "anyOf": [
+        {
+          "title": "ParentID",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ParentID"
+    },
+    "title": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./LocalizedString.json"
+            }
+          ],
+          "title": "Title"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Title"
+    },
+    "traits": {
+      "default": "undefined",
+      "description": "Traits",
+      "oneOf": [
+        {
+          "$ref": "./DataItemTraitType.json"
+        }
+      ],
+      "title": "Traits"
+    },
+    "type": {
+      "$ref": "./TypeClass.json",
+      "description": "Type",
+      "title": "Type"
+    },
+    "type_title": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./LocalizedString.json"
+            }
+          ],
+          "title": "TypeTitle"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "TypeTitle"
+    },
+    "value": {
+      "anyOf": [
+        {
+          "title": "ValueRaw"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ValueRaw"
+    },
+    "value_type": {
+      "anyOf": [
+        {
+          "title": "ValueType",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ValueType"
+    }
+  },
+  "required": [
+    "type"
+  ],
+  "type": "object"
+}

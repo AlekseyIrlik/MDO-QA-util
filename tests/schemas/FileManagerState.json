@@ -1,0 +1,18 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "uris": {
+      "description": "URIs",
+      "items": {
+        "format": "uri",
+        "type": "string"
+      },
+      "title": "URIs",
+      "type": "array"
+    }
+  },
+  "required": [
+    "uris"
+  ],
+  "type": "object"
+}

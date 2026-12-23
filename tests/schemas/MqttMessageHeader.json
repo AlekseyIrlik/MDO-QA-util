@@ -1,0 +1,248 @@
+{
+  "additionalProperties": {
+    "anyOf": [
+      {},
+      {
+        "type": "null"
+      }
+    ]
+  },
+  "properties": {
+    "Code": {
+      "anyOf": [
+        {
+          "format": "uint64",
+          "title": "Code",
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Code"
+    },
+    "CorrelationID": {
+      "anyOf": [
+        {
+          "title": "CorrelationID",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CorrelationID"
+    },
+    "Duration": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./TimeSpan.json"
+            }
+          ],
+          "title": "Duration"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Duration"
+    },
+    "ID": {
+      "anyOf": [
+        {
+          "title": "ID",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ID"
+    },
+    "Locale": {
+      "anyOf": [
+        {
+          "title": "Locale",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Locale"
+    },
+    "Name": {
+      "anyOf": [
+        {
+          "title": "Name",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Name"
+    },
+    "Priority": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./MqttMessagePriorityType.json"
+            }
+          ],
+          "title": "Priority"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Priority"
+    },
+    "ProgressTo": {
+      "anyOf": [
+        {
+          "title": "ProgressTo",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ProgressTo"
+    },
+    "ReplyTo": {
+      "anyOf": [
+        {
+          "title": "ReplyTo",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ReplyTo"
+    },
+    "ResultState": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./MqttResultStateType.json"
+            }
+          ],
+          "title": "ResultState"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ResultState"
+    },
+    "Schema": {
+      "anyOf": [
+        {
+          "title": "Schema",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Schema"
+    },
+    "Scope": {
+      "anyOf": [
+        {
+          "format": "byte",
+          "title": "Scope",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Scope"
+    },
+    "Sender": {
+      "anyOf": [
+        {
+          "title": "Sender",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Sender"
+    },
+    "Timestamp": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Timestamp"
+    },
+    "TraceID": {
+      "anyOf": [
+        {
+          "title": "TraceID",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "TraceID"
+    },
+    "TraceLocale": {
+      "anyOf": [
+        {
+          "title": "TraceLocale",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "TraceLocale"
+    },
+    "Ttl": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./TimeSpan.json"
+            }
+          ],
+          "title": "Ttl"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Ttl"
+    },
+    "User": {
+      "anyOf": [
+        {
+          "title": "User",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "User"
+    }
+  },
+  "type": "object"
+}

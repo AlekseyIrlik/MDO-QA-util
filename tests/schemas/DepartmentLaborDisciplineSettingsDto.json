@@ -1,0 +1,70 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "department": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./DepartmentDigestDto.json"
+            }
+          ],
+          "title": "Department"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Department"
+    },
+    "workplace_with_inherit": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./WorktimeWorkplaceWithInherit.json"
+            }
+          ],
+          "title": "WorkplaceWithInherit"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "WorkplaceWithInherit"
+    },
+    "workspace_with_inherit": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./WorktimeWorkspaceWithInherit.json"
+            }
+          ],
+          "title": "WorkspaceWithInherit"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "WorkspaceWithInherit"
+    },
+    "worktime_schedule_with_inherit": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./WorktimeScheduleWithInherit.json"
+            }
+          ],
+          "title": "WorktimeScheduleWithInherit"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "WorktimeScheduleWithInherit"
+    }
+  },
+  "type": "object"
+}

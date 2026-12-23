@@ -1,0 +1,27 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "accessToken": {
+      "description": "Bearer-токен обеспечивает простой механизм аутентификации и авторизации пользователей без необходимости использования cookies или сессий. Является частью стандарта аутентификации OAuth 2.0",
+      "title": "токен",
+      "type": "string"
+    },
+    "authenticationScheme": {
+      "description": "схема аутентификации в протоколе HTTP, которая определяет метод проверки подлинности клиента для доступа к защищённому ресурсу",
+      "title": "схема",
+      "type": "string"
+    },
+    "validTo": {
+      "description": "время, в течение которого токен считается действительным для аутентификации и авторизации доступа к ресурсам в веб-приложениях и API",
+      "format": "date-time",
+      "title": " годен до",
+      "type": "string"
+    }
+  },
+  "required": [
+    "accessToken",
+    "validTo",
+    "authenticationScheme"
+  ],
+  "type": "object"
+}

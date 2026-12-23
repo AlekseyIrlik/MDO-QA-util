@@ -1,0 +1,37 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "subjects": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./SubjectDigestDto.json"
+          },
+          "title": "Subjects",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Subjects"
+    },
+    "territory": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./TerritoryDigestDto.json"
+            }
+          ],
+          "title": "Territory"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Territory"
+    }
+  },
+  "type": "object"
+}

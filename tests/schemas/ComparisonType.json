@@ -1,0 +1,49 @@
+{
+  "description": "",
+  "enum": [
+    "undefined",
+    "equal",
+    "not_equal",
+    "like",
+    "not_like",
+    "empty",
+    "not_empty",
+    "between",
+    "not_between",
+    "less_than",
+    "greater_than",
+    "less_than_or_equal_to",
+    "greater_than_or_equal_to"
+  ],
+  "type": "string",
+  "x-enum-descriptions": [
+    "Undefined",
+    "IsEqualTo",
+    "IsNotEqualTo",
+    "IsLike",
+    "IsNotLike",
+    "IsEmpty",
+    "IsNotEmpty",
+    "Between",
+    "IsNotBetween",
+    "LessThan",
+    "GreaterThan",
+    "LessThanOrEqualTo",
+    "GreaterThanOrEqualTo"
+  ],
+  "x-enumNames": [
+    "Undefined",
+    "равно",
+    "не равно",
+    "содержит",
+    "IsNotLike",
+    "не задано",
+    "задано",
+    "между",
+    "вне",
+    "меньше чем",
+    "больше чем",
+    "меньше или равно",
+    "больше или равно"
+  ]
+}

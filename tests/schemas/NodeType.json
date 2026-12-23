@@ -1,0 +1,25 @@
+{
+  "description": "",
+  "enum": [
+    "undefined",
+    "prs-next-development",
+    "prs-next-server",
+    "prs-next-satellite",
+    "prs-next-controller"
+  ],
+  "type": "string",
+  "x-enum-descriptions": [
+    "Undefined",
+    "Development",
+    "Server",
+    "Satellite",
+    "Controller"
+  ],
+  "x-enumNames": [
+    "не определено",
+    "разработка",
+    "сервер",
+    "сателлит",
+    "контроллер"
+  ]
+}

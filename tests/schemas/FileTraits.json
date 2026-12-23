@@ -1,0 +1,26 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "is_hidden": {
+      "description": "файлы, которые не отображаются в графическом интерфейсе",
+      "title": "скрытый",
+      "type": "boolean"
+    },
+    "is_required_auth": {
+      "description": "для доступа к файлу требуется авторизация",
+      "title": "требуется авторизация",
+      "type": "boolean"
+    },
+    "is_required_https": {
+      "description": "для доступа к файлу требуется https",
+      "title": "требуется https",
+      "type": "boolean"
+    },
+    "is_system": {
+      "description": "признак файла, являющегося системным",
+      "title": "системный",
+      "type": "boolean"
+    }
+  },
+  "type": "object"
+}

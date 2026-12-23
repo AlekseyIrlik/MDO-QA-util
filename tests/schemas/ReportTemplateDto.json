@@ -1,0 +1,63 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "categories": {
+      "description": "Categories",
+      "items": {
+        "$ref": "./KeyValuePairOfStringAndLocalizedString.json"
+      },
+      "title": "Categories",
+      "type": "array"
+    },
+    "description": {
+      "anyOf": [
+        {
+          "title": "Description",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Description"
+    },
+    "name": {
+      "description": "Name",
+      "title": "Name",
+      "type": "string"
+    },
+    "output_parameters_schema": {
+      "anyOf": [
+        {
+          "title": "OutputParametersSchema"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "OutputParametersSchema"
+    },
+    "parameters_schema": {
+      "anyOf": [
+        {
+          "title": "ParametersSchema"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ParametersSchema"
+    },
+    "title": {
+      "description": "Title",
+      "title": "Title",
+      "type": "string"
+    }
+  },
+  "required": [
+    "name",
+    "title",
+    "categories"
+  ],
+  "type": "object"
+}

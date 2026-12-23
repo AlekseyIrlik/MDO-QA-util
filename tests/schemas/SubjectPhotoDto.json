@@ -1,0 +1,38 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "photo": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./PhotoDto.json"
+            }
+          ],
+          "title": "Photo"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Photo"
+    },
+    "subject": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./SubjectDigestDto.json"
+            }
+          ],
+          "title": "Subject"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Subject"
+    }
+  },
+  "type": "object"
+}

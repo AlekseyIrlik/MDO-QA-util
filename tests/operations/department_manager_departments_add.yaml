@@ -1,0 +1,13 @@
+name: создать подразделения
+method: POST
+endpoint: /organization/department/departments_add
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  items:
+    - title: ${TITLE}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/DepartmentsAddResponse.json

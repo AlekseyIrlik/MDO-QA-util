@@ -1,0 +1,16 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "AllowsAny": {
+      "description": "AllowsAny",
+      "title": "AllowsAny",
+      "type": "boolean"
+    },
+    "AllowsNone": {
+      "description": "AllowsNone",
+      "title": "AllowsNone",
+      "type": "boolean"
+    }
+  },
+  "type": "object"
+}

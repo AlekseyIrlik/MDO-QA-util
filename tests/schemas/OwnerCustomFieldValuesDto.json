@@ -1,0 +1,23 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "fields": {
+      "description": "Fields",
+      "items": {
+        "$ref": "./CustomFieldValueDto.json"
+      },
+      "title": "Fields",
+      "type": "array"
+    },
+    "owner_id": {
+      "description": "OwnerID",
+      "title": "OwnerID",
+      "type": "string"
+    }
+  },
+  "required": [
+    "owner_id",
+    "fields"
+  ],
+  "type": "object"
+}

@@ -1,0 +1,22 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "field_values": {
+      "additionalProperties": {
+        "anyOf": [
+          {},
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "description": "FieldValues",
+      "title": "FieldValues",
+      "type": "object"
+    }
+  },
+  "required": [
+    "field_values"
+  ],
+  "type": "object"
+}

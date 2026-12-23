@@ -1,0 +1,19 @@
+name: создать тип субъекта
+method: POST
+endpoint: /organization/subject_type/subject_types_add
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  items:
+    - field_set:
+        groups:
+          - fields:
+              - id: ${ID}
+                parameters: {}
+        title: ${TITLE}
+      title: ${TITLE}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/SubjectTypesAddResponse.json

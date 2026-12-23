@@ -1,0 +1,26 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "errors": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./EntityValidationFailure.json"
+          },
+          "title": "Errors",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Errors"
+    },
+    "is_valid": {
+      "description": "IsValid",
+      "title": "IsValid",
+      "type": "boolean"
+    }
+  },
+  "type": "object"
+}

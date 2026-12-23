@@ -1,0 +1,12 @@
+name: получить токен аутентификации
+method: POST
+endpoint: /authentication/token
+headers:
+  Accept: application/json
+  Content-Type: application/json
+body:
+  Login: ${LOGIN}
+  Password: ${PASSWORD}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/BearerTokenDto.json

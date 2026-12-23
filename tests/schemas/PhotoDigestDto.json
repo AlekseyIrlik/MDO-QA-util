@@ -1,0 +1,31 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "anyOf": [
+        {
+          "title": "Id",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Id"
+    },
+    "thumbnail": {
+      "anyOf": [
+        {
+          "format": "byte",
+          "title": "Thumbnail",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Thumbnail"
+    }
+  },
+  "type": "object"
+}

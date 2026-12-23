@@ -1,0 +1,5 @@
+{
+  "description": "массив байтов, представленный в виде hex строки",
+  "example": "1DD93B025A3A7F",
+  "type": "string"
+}

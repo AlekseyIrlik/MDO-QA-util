@@ -1,0 +1,21 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "keys": {
+      "anyOf": [
+        {
+          "items": {
+            "type": "string"
+          },
+          "title": "Keys",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Keys"
+    }
+  },
+  "type": "object"
+}

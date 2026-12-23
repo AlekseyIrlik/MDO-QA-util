@@ -1,0 +1,37 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "DataVerbalized": {
+      "anyOf": [
+        {
+          "title": "DataVerbalized",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "DataVerbalized"
+    },
+    "DisplayFormat": {
+      "$ref": "./DisplayFormatType.json",
+      "description": "DisplayFormat",
+      "title": "DisplayFormat"
+    },
+    "code": {
+      "$ref": "./IdentifierCode.json",
+      "description": "Code",
+      "title": "Code"
+    },
+    "type": {
+      "$ref": "./IdentifierType.json",
+      "description": "Type",
+      "title": "Type"
+    }
+  },
+  "required": [
+    "code",
+    "type"
+  ],
+  "type": "object"
+}

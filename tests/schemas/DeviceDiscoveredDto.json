@@ -1,0 +1,115 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "categories": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./KeyValuePairOfStringAndLocalizedString.json"
+          },
+          "title": "Categories",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Categories"
+    },
+    "configuration": {
+      "anyOf": [
+        {
+          "title": "Configuration"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Configuration"
+    },
+    "configuration_schema": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./LocalizedJObject.json"
+            }
+          ],
+          "title": "ConfigurationSchema"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ConfigurationSchema"
+    },
+    "data": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./DataItem.json"
+          },
+          "title": "Data",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Data"
+    },
+    "description": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./LocalizedString.json"
+            }
+          ],
+          "title": "Description"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Description"
+    },
+    "information": {
+      "$ref": "./DeviceInformationDto.json",
+      "description": "Information",
+      "title": "Information"
+    },
+    "protocol_version": {
+      "description": "ProtocolVersion",
+      "format": "byte",
+      "title": "ProtocolVersion",
+      "type": "integer"
+    },
+    "provider_endpoint": {
+      "$ref": "./EndpointSignature.json",
+      "description": "ProviderEndpoint",
+      "title": "ProviderEndpoint"
+    },
+    "title": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./LocalizedString.json"
+            }
+          ],
+          "title": "Title"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Title"
+    }
+  },
+  "required": [
+    "information",
+    "provider_endpoint"
+  ],
+  "type": "object"
+}

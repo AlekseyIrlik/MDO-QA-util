@@ -1,0 +1,58 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "Header": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./MqttMessageHeader.json"
+            }
+          ],
+          "title": "Header"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Header"
+    },
+    "IsRetained": {
+      "default": false,
+      "description": "IsRetained",
+      "title": "IsRetained",
+      "type": "boolean"
+    },
+    "Payload": {
+      "anyOf": [
+        {
+          "title": "Payload"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Payload"
+    },
+    "QOS": {
+      "default": 1,
+      "description": "QOS",
+      "format": "int32",
+      "title": "QOS",
+      "type": "integer"
+    },
+    "Topic": {
+      "anyOf": [
+        {
+          "title": "Topic",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Topic"
+    }
+  },
+  "type": "object"
+}

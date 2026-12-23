@@ -1,0 +1,55 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "Address": {
+      "deprecated": true,
+      "description": "Address",
+      "format": "int64",
+      "title": "Address",
+      "type": "integer",
+      "x-deprecatedMessage": "IPAddress.Address is address family dependent and has been deprecated. Use IPAddress.Equals to perform comparisons instead."
+    },
+    "AddressFamily": {
+      "$ref": "./AddressFamily.json",
+      "description": "AddressFamily",
+      "title": "AddressFamily"
+    },
+    "IsIPv4MappedToIPv6": {
+      "description": "IsIPv4MappedToIPv6",
+      "title": "IsIPv4MappedToIPv6",
+      "type": "boolean"
+    },
+    "IsIPv6LinkLocal": {
+      "description": "IsIPv6LinkLocal",
+      "title": "IsIPv6LinkLocal",
+      "type": "boolean"
+    },
+    "IsIPv6Multicast": {
+      "description": "IsIPv6Multicast",
+      "title": "IsIPv6Multicast",
+      "type": "boolean"
+    },
+    "IsIPv6SiteLocal": {
+      "description": "IsIPv6SiteLocal",
+      "title": "IsIPv6SiteLocal",
+      "type": "boolean"
+    },
+    "IsIPv6Teredo": {
+      "description": "IsIPv6Teredo",
+      "title": "IsIPv6Teredo",
+      "type": "boolean"
+    },
+    "IsIPv6UniqueLocal": {
+      "description": "IsIPv6UniqueLocal",
+      "title": "IsIPv6UniqueLocal",
+      "type": "boolean"
+    },
+    "ScopeId": {
+      "description": "ScopeId",
+      "format": "int64",
+      "title": "ScopeId",
+      "type": "integer"
+    }
+  },
+  "type": "object"
+}

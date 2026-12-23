@@ -1,0 +1,58 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "apb_state": {
+      "$ref": "./ApbStateType.json",
+      "description": "ApbState",
+      "title": "антипассбэк"
+    },
+    "general_state": {
+      "$ref": "./GeneralStateType.json",
+      "description": "GeneralState"
+    },
+    "perimeter_states": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./ChildPerimetersState.json"
+          },
+          "title": "периметры",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "PerimeterStates"
+    },
+    "subject_count": {
+      "anyOf": [
+        {
+          "format": "int32",
+          "title": "количество субъектов",
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "SubjectCount"
+    },
+    "territory_states": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./TerritoryWithinPerimeterState.json"
+          },
+          "title": "территории",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "TerritoryStates"
+    }
+  },
+  "type": "object"
+}

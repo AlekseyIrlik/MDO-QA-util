@@ -1,0 +1,20 @@
+{
+  "description": "",
+  "enum": [
+    "undefined",
+    "source",
+    "target"
+  ],
+  "type": "string",
+  "x-enum-descriptions": [
+    "Undefined",
+    "Source",
+    "Target"
+  ],
+  "x-enumFlags": true,
+  "x-enumNames": [
+    "Undefined",
+    "источник",
+    "объект"
+  ]
+}

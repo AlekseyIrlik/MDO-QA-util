@@ -1,0 +1,13 @@
+name: зарегистрировать файлы
+method: POST
+endpoint: /sys/files/files_register
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  items:
+    - path: ${PATH}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/FilesRegisterResponse.json

@@ -1,0 +1,7 @@
+name: сбросить субъектов на территории
+method: POST
+endpoint: /territory/${ID}/subjects_reset
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+expected_status_code: 200

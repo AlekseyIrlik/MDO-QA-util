@@ -1,0 +1,26 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "is_valid": {
+      "description": "IsValid",
+      "title": "IsValid",
+      "type": "boolean"
+    },
+    "validations": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./EntityValidationOfOperatorValidateDto.json"
+          },
+          "title": "Validations",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Validations"
+    }
+  },
+  "type": "object"
+}

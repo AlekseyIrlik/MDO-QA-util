@@ -1,0 +1,14 @@
+name: построить маршрут
+method: POST
+endpoint: /sys/territories/territories_route_build
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  root: ${ROOT}
+  subject: ${SUBJECT}
+  target: ${TARGET}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/RouteBuildCommandResponse.json

@@ -1,0 +1,30 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "default_access_profile_rules": {
+      "anyOf": [
+        {
+          "$ref": "./DefaultAccessProfileRulesDto.json"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "DefaultAccessProfileRules",
+      "title": "правила по умолчанию"
+    },
+    "main_configuration": {
+      "anyOf": [
+        {
+          "$ref": "./AccessProfileMainConfigurationDto.json"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "MainConfiguration",
+      "title": "режим идентификации"
+    }
+  },
+  "type": "object"
+}

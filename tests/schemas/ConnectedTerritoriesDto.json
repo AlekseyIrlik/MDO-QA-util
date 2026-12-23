@@ -1,0 +1,27 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "direction": {
+      "description": "Direction",
+      "format": "int32",
+      "title": "Direction",
+      "type": "integer"
+    },
+    "final_territory": {
+      "$ref": "./TerritoryDigestDto.json",
+      "description": "FinalTerritory",
+      "title": "FinalTerritory"
+    },
+    "start_territory": {
+      "$ref": "./TerritoryDigestDto.json",
+      "description": "StartTerritory",
+      "title": "StartTerritory"
+    }
+  },
+  "required": [
+    "start_territory",
+    "final_territory",
+    "direction"
+  ],
+  "type": "object"
+}

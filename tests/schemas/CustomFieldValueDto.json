@@ -1,0 +1,37 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "description": "ID",
+      "title": "ID",
+      "type": "string"
+    },
+    "title": {
+      "description": "Title",
+      "title": "Title",
+      "type": "string"
+    },
+    "type": {
+      "$ref": "./CustomFieldType.json",
+      "description": "Type",
+      "title": "Type"
+    },
+    "value": {
+      "anyOf": [
+        {
+          "title": "Value"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Value"
+    }
+  },
+  "required": [
+    "id",
+    "type",
+    "title"
+  ],
+  "type": "object"
+}

@@ -1,0 +1,54 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "days_per_week": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./TimeSpan.json"
+            }
+          ],
+          "title": "DaysPerWeek"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "DaysPerWeek"
+    },
+    "hours_per_day": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./TimeSpan.json"
+            }
+          ],
+          "title": "HoursPerDay"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "HoursPerDay"
+    },
+    "hours_per_week": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./TimeSpan.json"
+            }
+          ],
+          "title": "HoursPerWeek"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "HoursPerWeek"
+    }
+  },
+  "type": "object"
+}

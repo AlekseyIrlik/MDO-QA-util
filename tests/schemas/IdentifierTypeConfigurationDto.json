@@ -1,0 +1,33 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "display_format": {
+      "$ref": "./DisplayFormatType.json",
+      "description": "DisplayFormat",
+      "title": "DisplayFormat"
+    },
+    "is_readonly": {
+      "description": "IsReadonly",
+      "title": "IsReadonly",
+      "type": "boolean"
+    },
+    "title": {
+      "anyOf": [
+        {
+          "title": "Title",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Title"
+    },
+    "type": {
+      "$ref": "./IdentifierType.json",
+      "description": "Type",
+      "title": "Type"
+    }
+  },
+  "type": "object"
+}

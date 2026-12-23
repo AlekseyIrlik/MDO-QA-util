@@ -1,0 +1,14 @@
+name: задать настройки операторов
+method: POST
+endpoint: /manage/operator/operators_settings_set
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  items:
+    - key: ${KEY}
+      owner: ${OWNER}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/OperatorsSettingsSetResponse.json

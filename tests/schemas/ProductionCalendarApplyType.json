@@ -1,0 +1,16 @@
+{
+  "description": "",
+  "enum": [
+    "none",
+    "replace"
+  ],
+  "type": "string",
+  "x-enum-descriptions": [
+    "None",
+    "Replace"
+  ],
+  "x-enumNames": [
+    "не применять",
+    "применять с заменой"
+  ]
+}

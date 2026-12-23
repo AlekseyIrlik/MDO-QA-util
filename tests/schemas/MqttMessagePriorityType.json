@@ -1,0 +1,31 @@
+{
+  "description": "",
+  "enum": [
+    "lowest",
+    "lower",
+    "low",
+    "normal",
+    "high",
+    "higher",
+    "highest"
+  ],
+  "type": "string",
+  "x-enum-descriptions": [
+    "Lowest",
+    "Lower",
+    "Low",
+    "Normal",
+    "High",
+    "Higher",
+    "Highest"
+  ],
+  "x-enumNames": [
+    "Lowest",
+    "Lower",
+    "Low",
+    "Normal",
+    "High",
+    "Higher",
+    "Highest"
+  ]
+}

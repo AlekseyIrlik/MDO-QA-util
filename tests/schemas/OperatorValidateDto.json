@@ -1,0 +1,42 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "login": {
+      "anyOf": [
+        {
+          "title": "Login",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Login"
+    },
+    "password": {
+      "anyOf": [
+        {
+          "title": "Password",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Password"
+    },
+    "subject_id": {
+      "anyOf": [
+        {
+          "title": "SubjectID",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "SubjectID"
+    }
+  },
+  "type": "object"
+}

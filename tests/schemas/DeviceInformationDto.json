@@ -1,0 +1,70 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "model": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./LocalizedString.json"
+            }
+          ],
+          "title": "Model"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Model"
+    },
+    "serial": {
+      "anyOf": [
+        {
+          "title": "Serial",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Serial"
+    },
+    "signature": {
+      "$ref": "./DeviceSignature.json",
+      "description": "Signature",
+      "title": "Signature"
+    },
+    "vendor": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./LocalizedString.json"
+            }
+          ],
+          "title": "Vendor"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Vendor"
+    },
+    "version": {
+      "anyOf": [
+        {
+          "title": "Version",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Version"
+    }
+  },
+  "required": [
+    "signature"
+  ],
+  "type": "object"
+}

@@ -1,0 +1,7 @@
+name: открыть территорию
+method: POST
+endpoint: /territory/${ID}/open
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+expected_status_code: 200

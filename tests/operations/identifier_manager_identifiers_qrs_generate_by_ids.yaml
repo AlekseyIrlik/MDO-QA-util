@@ -1,0 +1,13 @@
+name: сгенерировать QR-коды по ID идентификаторов
+method: POST
+endpoint: /organization/identifier/identifiers_qrs_generate_by_ids
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  items:
+    - {}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/IdentifiersQRsGenerateByIdsResponse.json

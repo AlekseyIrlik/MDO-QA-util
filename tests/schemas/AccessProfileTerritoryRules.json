@@ -1,0 +1,118 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "alarm_remove": {
+      "anyOf": [
+        {
+          "title": "снятие тревоги",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "AlarmRemove"
+    },
+    "allow_access_by_one_factor": {
+      "anyOf": [
+        {
+          "title": "доступ по одному фактору",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "AllowAccessByOneFactor"
+    },
+    "allow_access_on_antipassback": {
+      "anyOf": [
+        {
+          "title": "доступ при антипассбэке",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "AllowAccessOnAntipassback"
+    },
+    "allow_access_when_blocked": {
+      "anyOf": [
+        {
+          "title": "доступ при блокировке",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "AllowAccessWhenBlocked"
+    },
+    "allow_entry_out_of_schedule_access": {
+      "anyOf": [
+        {
+          "title": "вход вне расписания",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "AllowEntryOutOfScheduleAccess"
+    },
+    "allow_exit_out_of_schedule_access": {
+      "anyOf": [
+        {
+          "title": "выход вне расписания",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "AllowExitOutOfScheduleAccess"
+    },
+    "allow_turning_off_sound_open_door": {
+      "anyOf": [
+        {
+          "title": "выключение звука незакрытой двери",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "AllowTurningOffSoundOpenDoor"
+    },
+    "group_access_mode": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./GroupAccessMode.json"
+            }
+          ],
+          "title": "групповой доступ"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "GroupAccessMode"
+    },
+    "guard_control": {
+      "anyOf": [
+        {
+          "title": "управление охраной",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "GuardControl"
+    }
+  },
+  "type": "object"
+}

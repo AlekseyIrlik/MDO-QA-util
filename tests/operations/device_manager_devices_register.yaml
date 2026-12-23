@@ -1,0 +1,14 @@
+name: зарегистрировать устройства
+method: POST
+endpoint: /scheme/device/devices_register
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  items:
+    - provider_endpoint: ${PROVIDER_ENDPOINT}
+      signature: {}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/DevicesRegisterResponse.json

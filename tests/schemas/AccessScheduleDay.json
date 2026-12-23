@@ -1,0 +1,27 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "date": {
+      "description": "Date",
+      "format": "date",
+      "title": "Date",
+      "type": "string"
+    },
+    "intervals": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./LocalTimeInterval.json"
+          },
+          "title": "Intervals",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Intervals"
+    }
+  },
+  "type": "object"
+}

@@ -1,0 +1,18 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "Verbalize": {
+      "anyOf": [
+        {
+          "title": "Verbalize",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Verbalize"
+    }
+  },
+  "type": "object"
+}

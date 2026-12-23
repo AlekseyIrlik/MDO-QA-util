@@ -1,0 +1,90 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "$subjects": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./SubjectState.json"
+          },
+          "title": "SubjectState",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "SubjectState"
+    },
+    "access_point_states": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./AccessPointState.json"
+          },
+          "title": "точки доступа",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "AccessPointStates"
+    },
+    "apb_state": {
+      "$ref": "./ApbStateType.json",
+      "description": "ApbState",
+      "title": "антипассбэк"
+    },
+    "general_state": {
+      "$ref": "./GeneralStateType.json",
+      "description": "GeneralState"
+    },
+    "subject_count": {
+      "description": "SubjectCount",
+      "format": "int32",
+      "title": "количество субъектов",
+      "type": "integer"
+    },
+    "subject_slots_free": {
+      "anyOf": [
+        {
+          "format": "int32",
+          "title": "свободно мест",
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "FreePlaces"
+    },
+    "subject_slots_max": {
+      "anyOf": [
+        {
+          "format": "int32",
+          "title": "максимальное количество субъектов",
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "SubjectSlotsMax"
+    },
+    "subject_slots_min": {
+      "anyOf": [
+        {
+          "format": "int32",
+          "title": "минимальное количество субъектов",
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "SubjectSlotsMin"
+    }
+  },
+  "type": "object"
+}

@@ -1,0 +1,45 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "fields": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./RecognizedCustomFieldDto.json"
+          },
+          "title": "Fields",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Fields"
+    },
+    "photo": {
+      "anyOf": [
+        {
+          "title": "Photo",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Photo"
+    },
+    "title": {
+      "anyOf": [
+        {
+          "title": "Title",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Title"
+    }
+  },
+  "type": "object"
+}

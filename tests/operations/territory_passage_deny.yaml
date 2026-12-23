@@ -1,0 +1,10 @@
+name: отказать в проходе
+method: POST
+endpoint: /territory/${ID}/passage_deny
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  access_point_id: ${ACCESS_POINT_ID}
+expected_status_code: 200

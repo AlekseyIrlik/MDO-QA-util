@@ -1,0 +1,21 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "territory_compositions": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./AccessProfileResultingTerritoryCompositionDto.json"
+          },
+          "title": "TerritoryCompositions",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "TerritoryCompositions"
+    }
+  },
+  "type": "object"
+}

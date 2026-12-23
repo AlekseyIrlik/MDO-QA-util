@@ -1,0 +1,9 @@
+name: снять устройства с регистрации
+method: POST
+endpoint: /scheme/device/devices_unregister
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body: {}
+expected_status_code: 200

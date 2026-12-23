@@ -1,0 +1,22 @@
+{
+  "description": "",
+  "enum": [
+    "undefined",
+    "error",
+    "warning",
+    "info"
+  ],
+  "type": "string",
+  "x-enum-descriptions": [
+    "Undefined",
+    "Error",
+    "Warning",
+    "Info"
+  ],
+  "x-enumNames": [
+    "Undefined",
+    "Error",
+    "Warning",
+    "Info"
+  ]
+}

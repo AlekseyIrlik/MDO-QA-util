@@ -1,0 +1,11 @@
+name: получить настройки трудовой дисциплины (POST /organization/department/labor_discipline_settings_get)
+method: POST
+endpoint: /organization/department/labor_discipline_settings_get
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body: {}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/DepartmentsLaborDisciplineSettingsGetResponse.json

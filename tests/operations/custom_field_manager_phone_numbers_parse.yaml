@@ -1,0 +1,13 @@
+name: разобрать телефонные номера
+method: POST
+endpoint: /manage/custom_field/phone_numbers_parse
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  items:
+    - value: ${VALUE}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/PhoneNumbersParseResponse.json

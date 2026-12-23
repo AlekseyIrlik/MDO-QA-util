@@ -1,0 +1,15 @@
+name: создать группы операторов
+method: POST
+endpoint: /manage/operator_group/operator_groups_add
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  items:
+    - permissions:
+        - {}
+      title: ${TITLE}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/OperatorGroupsAddResponse.json

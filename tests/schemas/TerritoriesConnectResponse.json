@@ -1,0 +1,33 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "changes": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./EntityModificationOfTerritoryDto.json"
+          },
+          "title": "Changes",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Changes"
+    },
+    "message": {
+      "anyOf": [
+        {
+          "title": "Message",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Message"
+    }
+  },
+  "type": "object"
+}

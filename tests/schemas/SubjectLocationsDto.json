@@ -1,0 +1,80 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "entry_timestamp": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "EntryTimestamp",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "EntryTimestamp"
+    },
+    "exit_timestamp": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "ExitTimestamp",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ExitTimestamp"
+    },
+    "perimeter": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./EntityIDTitleOfString.json"
+            }
+          ],
+          "title": "Perimeter"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Perimeter"
+    },
+    "subject": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./EntityIDTitleOfString.json"
+            }
+          ],
+          "title": "Subject"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Subject"
+    },
+    "territory": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./EntityIDTitleOfString.json"
+            }
+          ],
+          "title": "Territory"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Territory"
+    }
+  },
+  "type": "object"
+}

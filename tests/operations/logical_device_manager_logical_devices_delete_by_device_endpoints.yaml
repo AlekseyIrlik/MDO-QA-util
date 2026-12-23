@@ -1,0 +1,11 @@
+name: удалить логические устройства по конечной точке устройства
+method: POST
+endpoint: /scheme/logical_device/logical_devices_delete_by_device_endpoints
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body: {}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/LogicalDevicesDeleteResponse.json

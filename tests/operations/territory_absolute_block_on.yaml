@@ -1,0 +1,7 @@
+name: абсолютная блокировка территории
+method: POST
+endpoint: /territory/${ID}/absolute_block_on
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+expected_status_code: 200

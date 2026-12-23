@@ -1,0 +1,11 @@
+name: сбросить запрет повторного прохода для субъектов
+method: POST
+endpoint: /sys/territories/antipassback_subjects_reset
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body: {}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/AntipassbackSubjectsResetResponse.json

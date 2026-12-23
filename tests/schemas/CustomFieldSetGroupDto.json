@@ -1,0 +1,29 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "fields": {
+      "description": "Fields",
+      "items": {
+        "$ref": "./CustomFieldSetItemDto.json"
+      },
+      "title": "Fields",
+      "type": "array"
+    },
+    "title": {
+      "anyOf": [
+        {
+          "title": "Title",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Title"
+    }
+  },
+  "required": [
+    "fields"
+  ],
+  "type": "object"
+}

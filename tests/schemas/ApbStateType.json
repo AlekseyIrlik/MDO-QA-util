@@ -1,0 +1,19 @@
+{
+  "description": "",
+  "enum": [
+    "undefined",
+    "on",
+    "off"
+  ],
+  "type": "string",
+  "x-enum-descriptions": [
+    "Undifined",
+    "On",
+    "Off"
+  ],
+  "x-enumNames": [
+    "неизвестно",
+    "включен",
+    "выключен"
+  ]
+}

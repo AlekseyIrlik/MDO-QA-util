@@ -1,0 +1,30 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "item": {
+      "$ref": "./OperatorValidateDto.json",
+      "description": "элемент",
+      "title": "элемент"
+    },
+    "result": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./EntityValidationResult.json"
+            }
+          ],
+          "title": "Result"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Result"
+    }
+  },
+  "required": [
+    "item"
+  ],
+  "type": "object"
+}

@@ -1,0 +1,20 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "key": {
+      "$ref": "./IdentifierKey.json",
+      "description": "Key",
+      "title": "Key"
+    },
+    "pin": {
+      "description": "Pin",
+      "title": "Pin",
+      "type": "string"
+    }
+  },
+  "required": [
+    "key",
+    "pin"
+  ],
+  "type": "object"
+}

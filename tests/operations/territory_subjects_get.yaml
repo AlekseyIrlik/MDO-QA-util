@@ -1,0 +1,9 @@
+name: получить субъектов на территории
+method: POST
+endpoint: /territory/${ID}/subjects_get
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/SubjectsGetResponse.json

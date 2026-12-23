@@ -1,0 +1,20 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "operator": {
+      "$ref": "./OperatorDto.json",
+      "description": "Operator",
+      "title": "Operator"
+    },
+    "operator_group": {
+      "$ref": "./OperatorGroupDto.json",
+      "description": "OperatorGroup",
+      "title": "OperatorGroup"
+    }
+  },
+  "required": [
+    "operator",
+    "operator_group"
+  ],
+  "type": "object"
+}

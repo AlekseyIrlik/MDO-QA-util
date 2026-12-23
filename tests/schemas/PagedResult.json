@@ -1,0 +1,27 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "page_index": {
+      "description": "номер страницы",
+      "format": "int32",
+      "title": "номер страницы",
+      "type": "integer"
+    },
+    "page_size": {
+      "description": "размер страницы",
+      "format": "int32",
+      "title": "размер страницы",
+      "type": "integer"
+    },
+    "total_count": {
+      "description": "всего",
+      "format": "int32",
+      "title": "всего",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "page_size"
+  ],
+  "type": "object"
+}

@@ -1,0 +1,16 @@
+name: сформировать отчеты
+method: POST
+endpoint: /system/report/reports_generate
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  items:
+    - output_parameters:
+        format: pdf
+        records_count_max: 5000
+      template_name: ${TEMPLATE_NAME}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/ReportsGenerateResponse.json

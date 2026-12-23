@@ -1,0 +1,14 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "description": "ID",
+      "title": "ID",
+      "type": "string"
+    }
+  },
+  "required": [
+    "id"
+  ],
+  "type": "object"
+}

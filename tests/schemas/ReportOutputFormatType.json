@@ -1,0 +1,31 @@
+{
+  "description": "",
+  "enum": [
+    "undefined",
+    "xls",
+    "xlsx",
+    "doc",
+    "docx",
+    "csv",
+    "pdf"
+  ],
+  "type": "string",
+  "x-enum-descriptions": [
+    "Undefined",
+    "XLS",
+    "XLSX",
+    "DOC",
+    "DOCX",
+    "CSV",
+    "PDF"
+  ],
+  "x-enumNames": [
+    "Undefined",
+    "Microsoft Excel (xls)",
+    "Office Open spreadsheet (xlsx)",
+    "Microsoft Word (doc)",
+    "Office Open document (docx)",
+    "Comma Separated Values (csv)",
+    "Portable Document Format (pdf)"
+  ]
+}

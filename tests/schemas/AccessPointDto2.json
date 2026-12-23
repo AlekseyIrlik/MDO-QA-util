@@ -1,0 +1,180 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "categories": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./KeyValuePairOfStringAndLocalizedString.json"
+          },
+          "title": "Categories",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Categories"
+    },
+    "configuration": {
+      "anyOf": [
+        {
+          "title": "Configuration"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Configuration"
+    },
+    "configuration_schema": {
+      "anyOf": [
+        {
+          "title": "ConfigurationSchema"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ConfigurationSchema"
+    },
+    "correlation_data": {
+      "anyOf": [
+        {
+          "title": "CorrelationData"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CorrelationData"
+    },
+    "data": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./DataItem.json"
+          },
+          "title": "Data",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Data"
+    },
+    "description": {
+      "anyOf": [
+        {
+          "title": "Description",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Description"
+    },
+    "device_endpoint": {
+      "$ref": "./EndpointSignature.json",
+      "description": "DeviceEndpoint",
+      "title": "DeviceEndpoint"
+    },
+    "enabled": {
+      "description": "Enabled",
+      "title": "Enabled",
+      "type": "boolean"
+    },
+    "endpoint": {
+      "$ref": "./EndpointSignature.json",
+      "description": "Endpoint",
+      "title": "Endpoint"
+    },
+    "modified_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "ModifiedAt",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ModifiedAt"
+    },
+    "modified_by": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./UserPrincipalDigestDto.json"
+            }
+          ],
+          "title": "ModifiedBy"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ModifiedBy"
+    },
+    "name": {
+      "description": "Name",
+      "title": "Name",
+      "type": "string"
+    },
+    "provider_endpoint": {
+      "$ref": "./EndpointSignature.json",
+      "description": "ProviderEndpoint",
+      "title": "ProviderEndpoint"
+    },
+    "registered_at": {
+      "description": "RegisteredAt",
+      "format": "date-time",
+      "title": "RegisteredAt",
+      "type": "string"
+    },
+    "registered_by": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./UserPrincipalDigestDto.json"
+            }
+          ],
+          "title": "RegisteredBy"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "RegisteredBy"
+    },
+    "title": {
+      "anyOf": [
+        {
+          "title": "Title",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Title"
+    },
+    "type": {
+      "$ref": "./AccessPointType.json",
+      "description": "Type",
+      "title": "Type"
+    }
+  },
+  "required": [
+    "name",
+    "type",
+    "endpoint",
+    "provider_endpoint"
+  ],
+  "type": "object"
+}

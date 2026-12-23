@@ -1,0 +1,37 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "items": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./VerbalizedStateItem.json"
+          },
+          "title": "элементы",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "список элементов"
+    },
+    "title": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./LocalizedString.json"
+            }
+          ],
+          "title": "Title"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Title"
+    }
+  },
+  "type": "object"
+}

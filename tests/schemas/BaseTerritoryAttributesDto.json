@@ -1,0 +1,165 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "access_type": {
+      "$ref": "./AccessType.json",
+      "description": "AccessType",
+      "title": "AccessType"
+    },
+    "can_delete": {
+      "anyOf": [
+        {
+          "title": "CanDelete",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CanDelete"
+    },
+    "can_write": {
+      "anyOf": [
+        {
+          "title": "CanWrite",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CanWrite"
+    },
+    "created_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "CreatedAt",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CreatedAt"
+    },
+    "created_by": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./UserPrincipalDigestDto.json"
+            }
+          ],
+          "title": "CreatedBy"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CreatedBy"
+    },
+    "deleted_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "DeletedAt",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "DeletedAt"
+    },
+    "deleted_by": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./UserPrincipalDigestDto.json"
+            }
+          ],
+          "title": "DeletedBy"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "DeletedBy"
+    },
+    "id": {
+      "anyOf": [
+        {
+          "title": "Id",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Id"
+    },
+    "is_antipassback": {
+      "description": "IsAntiPassBack",
+      "title": "IsAntiPassBack",
+      "type": "boolean"
+    },
+    "max_num_of_people_on_territory": {
+      "anyOf": [
+        {
+          "format": "int32",
+          "title": "MaxNumOfPeopleOnTerritory",
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "MaxNumOfPeopleOnTerritory"
+    },
+    "min_num_of_people_on_territory": {
+      "anyOf": [
+        {
+          "format": "int32",
+          "title": "MinNumOfPeopleOnTerritory",
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "MinNumOfPeopleOnTerritory"
+    },
+    "modified_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "ModifiedAt",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ModifiedAt"
+    },
+    "modified_by": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./UserPrincipalDigestDto.json"
+            }
+          ],
+          "title": "ModifiedBy"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ModifiedBy"
+    }
+  },
+  "type": "object"
+}

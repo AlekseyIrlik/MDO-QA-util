@@ -1,0 +1,27 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "access_point": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./AccessPointDigestDto.json"
+            }
+          ],
+          "title": "AccessPoint"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "AccessPoint"
+    },
+    "direction": {
+      "$ref": "./Direction.json",
+      "description": "Direction",
+      "title": "Direction"
+    }
+  },
+  "type": "object"
+}

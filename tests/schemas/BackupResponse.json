@@ -1,0 +1,28 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "entries_count": {
+      "description": "EntriesCount",
+      "format": "int64",
+      "title": "EntriesCount",
+      "type": "integer"
+    },
+    "entries_deleted_count": {
+      "default": 0,
+      "description": "EntriesDeletedCount",
+      "format": "int64",
+      "title": "EntriesDeletedCount",
+      "type": "integer"
+    },
+    "file": {
+      "$ref": "./FileDto.json",
+      "description": "File",
+      "title": "File"
+    }
+  },
+  "required": [
+    "file",
+    "entries_count"
+  ],
+  "type": "object"
+}

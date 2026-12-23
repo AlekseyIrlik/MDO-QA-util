@@ -1,0 +1,14 @@
+name: зарегистрировать точку доступа
+method: POST
+endpoint: /scheme/access_point/access_points_register
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  items:
+    - model: ${MODEL}
+      node_id: ${NODE_ID}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/AccessPointsRegisterResponse.json

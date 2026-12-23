@@ -1,0 +1,21 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "available_compare_operations": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./ComparisonType.json"
+          },
+          "title": "AvailableCompareOperations",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "AvailableCompareOperations"
+    }
+  },
+  "type": "object"
+}

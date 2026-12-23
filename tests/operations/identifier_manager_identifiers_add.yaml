@@ -1,0 +1,14 @@
+name: добавить идентификаторы
+method: POST
+endpoint: /organization/identifier/identifiers_add
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  items:
+    - subject_id: ${SUBJECT_ID}
+      type: card
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/IdentifiersAddResponse.json

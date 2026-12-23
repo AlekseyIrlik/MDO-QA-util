@@ -1,0 +1,45 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "blocked": {
+      "anyOf": [
+        {
+          "default": false,
+          "title": "Blocked",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Blocked"
+    },
+    "delete_on_expiration": {
+      "anyOf": [
+        {
+          "default": false,
+          "title": "DeleteOnExpiration",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "DeleteOnExpiration"
+    },
+    "withdraw_identifier": {
+      "anyOf": [
+        {
+          "default": false,
+          "title": "WithdrawIdentifier",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "WithdrawIdentifier"
+    }
+  },
+  "type": "object"
+}

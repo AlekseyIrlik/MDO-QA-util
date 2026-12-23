@@ -1,0 +1,9 @@
+name: получить вербализованное состояние (POST /manage/operator/verbalized_state_get)
+method: POST
+endpoint: /manage/operator/verbalized_state_get
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/VerbalizedStateGetResponse.json

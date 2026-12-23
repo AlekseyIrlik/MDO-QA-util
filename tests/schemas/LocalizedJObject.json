@@ -1,0 +1,50 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "Cultures": {
+      "anyOf": [
+        {
+          "items": {
+            "type": "string"
+          },
+          "title": "Cultures",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Cultures"
+    },
+    "IsLocalized": {
+      "description": "IsLocalized",
+      "title": "IsLocalized",
+      "type": "boolean"
+    },
+    "Value": {
+      "anyOf": [
+        {
+          "title": "Value"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Value"
+    },
+    "Values": {
+      "anyOf": [
+        {
+          "additionalProperties": {},
+          "title": "Values",
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Values"
+    }
+  },
+  "type": "object"
+}

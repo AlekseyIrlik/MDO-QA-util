@@ -1,0 +1,9 @@
+name: снять абсолютную блокировку территорий
+method: POST
+endpoint: /sys/territories/territories_absolute_block_off
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body: {}
+expected_status_code: 200

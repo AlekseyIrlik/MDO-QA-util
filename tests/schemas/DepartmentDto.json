@@ -1,0 +1,276 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "can_delete": {
+      "anyOf": [
+        {
+          "title": "CanDelete",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CanDelete"
+    },
+    "can_write": {
+      "anyOf": [
+        {
+          "title": "CanWrite",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CanWrite"
+    },
+    "created_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "CreatedAt",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CreatedAt"
+    },
+    "created_by": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./UserPrincipalDigestDto.json"
+            }
+          ],
+          "title": "CreatedBy"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CreatedBy"
+    },
+    "data": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./DepartmentExtraDataDto.json"
+            }
+          ],
+          "title": "Data"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Data"
+    },
+    "deleted_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "DeletedAt",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "DeletedAt"
+    },
+    "deleted_by": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./UserPrincipalDigestDto.json"
+            }
+          ],
+          "title": "DeletedBy"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "DeletedBy"
+    },
+    "deletion_time": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "DeletionTime",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "DeletionTime"
+    },
+    "department_access_profiles": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./OrderedAccessProfileDto.json"
+          },
+          "title": "DepartmentAccessProfiles",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "DepartmentAccessProfiles"
+    },
+    "description": {
+      "anyOf": [
+        {
+          "title": "Description",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Description"
+    },
+    "id": {
+      "anyOf": [
+        {
+          "title": "Id",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Id"
+    },
+    "modified_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "title": "ModifiedAt",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ModifiedAt"
+    },
+    "modified_by": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./UserPrincipalDigestDto.json"
+            }
+          ],
+          "title": "ModifiedBy"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ModifiedBy"
+    },
+    "parent_department": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./DepartmentDigestDto.json"
+            }
+          ],
+          "title": "ParentDepartment"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ParentDepartment"
+    },
+    "tags": {
+      "anyOf": [
+        {
+          "items": {
+            "type": "string"
+          },
+          "title": "Tags",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Tags"
+    },
+    "title": {
+      "anyOf": [
+        {
+          "title": "Title",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Title"
+    },
+    "workplace": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./LocationsLaborDisciplineAccountingDto.json"
+            }
+          ],
+          "title": "Workplace"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Workplace"
+    },
+    "workspace": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./LocationsLaborDisciplineAccountingDto.json"
+            }
+          ],
+          "title": "Workspace"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Workspace"
+    },
+    "worktime_schedule": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./WorktimeScheduleDigestDto.json"
+            }
+          ],
+          "title": "WorktimeSchedule"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "WorktimeSchedule"
+    }
+  },
+  "type": "object"
+}

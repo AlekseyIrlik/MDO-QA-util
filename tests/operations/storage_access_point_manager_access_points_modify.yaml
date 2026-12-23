@@ -1,0 +1,11 @@
+name: изменить точку доступа
+method: POST
+endpoint: /scheme/access_point/access_points_modify
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  items:
+    - id: ${ID}
+expected_status_code: 200

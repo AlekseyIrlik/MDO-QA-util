@@ -1,0 +1,11 @@
+name: получить список тегов (POST /scheme/perimeter/tags_list)
+method: POST
+endpoint: /scheme/perimeter/tags_list
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body: {}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/EntityTagsListResponse.json

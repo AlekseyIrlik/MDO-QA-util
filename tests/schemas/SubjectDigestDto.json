@@ -1,0 +1,76 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "can_delete": {
+      "anyOf": [
+        {
+          "title": "возможность удалять",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "свойство, определяющее возможность удалять пользователя"
+    },
+    "can_write": {
+      "anyOf": [
+        {
+          "title": "возможность записывать",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "свойство, определяющее возможность записывать пользователя"
+    },
+    "id": {
+      "type": "string"
+    },
+    "is_active": {
+      "anyOf": [
+        {
+          "title": "является активным",
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "свойство, определяющее, активен ли пользователь"
+    },
+    "photo": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./PhotoDigestDto.json"
+            }
+          ],
+          "title": "Photo"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Photo"
+    },
+    "title": {
+      "anyOf": [
+        {
+          "title": "название",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "отображаемое название пользователя"
+    }
+  },
+  "required": [
+    "id"
+  ],
+  "type": "object"
+}

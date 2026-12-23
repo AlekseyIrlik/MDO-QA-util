@@ -1,0 +1,16 @@
+name: создать операторов
+method: POST
+endpoint: /manage/operator/operators_add
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  items:
+    - login: ${LOGIN}
+      operator_group_id: ${OPERATOR_GROUP_ID}
+      password: ${PASSWORD}
+      subject_id: ${SUBJECT_ID}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/OperatorsAddResponse.json

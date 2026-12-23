@@ -1,0 +1,43 @@
+{
+  "description": "",
+  "enum": [
+    "undefined",
+    "string",
+    "boolean",
+    "enum",
+    "email",
+    "phone_number",
+    "number",
+    "date_time",
+    "subject",
+    "file",
+    "image"
+  ],
+  "type": "string",
+  "x-enum-descriptions": [
+    "Undefined",
+    "String",
+    "Boolean",
+    "Enum",
+    "Email",
+    "PhoneNumber",
+    "Number",
+    "DateTime",
+    "Subject",
+    "File",
+    "Image"
+  ],
+  "x-enumNames": [
+    "неопределенный",
+    "текст",
+    "логический",
+    "список",
+    "электронная почта",
+    "номер телефона",
+    "число",
+    "дата/время",
+    "ссылка на субъект",
+    "файл",
+    "изображение"
+  ]
+}

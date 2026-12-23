@@ -1,0 +1,22 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "contact_subject": {
+      "anyOf": [
+        {
+          "oneOf": [
+            {
+              "$ref": "./SubjectDigestDto.json"
+            }
+          ],
+          "title": "ContactSubject"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ContactSubject"
+    }
+  },
+  "type": "object"
+}

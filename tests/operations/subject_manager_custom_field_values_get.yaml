@@ -1,0 +1,15 @@
+name: получить значения настраиваемых полей
+method: POST
+endpoint: /organization/subject/custom_field_values_get
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  custom_field_ids:
+    - ${CUSTOM_FIELD_IDS_ITEM}
+  owner_ids:
+    - ${OWNER_IDS_ITEM}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/CustomFieldValuesGetResponse.json

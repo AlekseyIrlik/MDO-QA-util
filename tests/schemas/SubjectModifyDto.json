@@ -1,0 +1,167 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "access_profiles": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./OrderedAccessProfileDto.json"
+          },
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "AccessProfiles",
+      "title": "AccessProfiles"
+    },
+    "custom_fields": {
+      "anyOf": [
+        {
+          "$ref": "./CustomFieldsValueMutationDto.json"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "CustomFields",
+      "title": "CustomFields"
+    },
+    "department": {
+      "anyOf": [
+        {
+          "$ref": "./DepartmentDigestDto.json"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Department",
+      "title": "Department"
+    },
+    "id": {
+      "description": "Id",
+      "title": "Id",
+      "type": "string"
+    },
+    "is_active": {
+      "anyOf": [
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "IsActive",
+      "title": "IsActive"
+    },
+    "owner_of_territories": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./TerritoryDigestDto.json"
+          },
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "OwnerOfTerritories",
+      "title": "OwnerOfTerritories"
+    },
+    "photo": {
+      "anyOf": [
+        {
+          "$ref": "./PhotoSetDto.json"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Photo",
+      "title": "Photo"
+    },
+    "tags": {
+      "anyOf": [
+        {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Tags",
+      "title": "Tags"
+    },
+    "title": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Title",
+      "title": "Title"
+    },
+    "type": {
+      "anyOf": [
+        {
+          "$ref": "./EntityIDOfString.json"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Type",
+      "title": "Type"
+    },
+    "workplace": {
+      "anyOf": [
+        {
+          "$ref": "./LocationsLaborDisciplineAccounting.json"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Workplace",
+      "title": "Workplace"
+    },
+    "workspace": {
+      "anyOf": [
+        {
+          "$ref": "./LocationsLaborDisciplineAccounting.json"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Workspace",
+      "title": "Workspace"
+    },
+    "worktime_schedule": {
+      "anyOf": [
+        {
+          "$ref": "./WorktimeScheduleDigestDto.json"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "WorktimeSchedule",
+      "title": "WorktimeSchedule"
+    }
+  },
+  "required": [
+    "id"
+  ],
+  "type": "object"
+}

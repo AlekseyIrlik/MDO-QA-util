@@ -1,0 +1,14 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "identifier_key": {
+      "$ref": "./IdentifierKey.json",
+      "description": "Key",
+      "title": "Key"
+    }
+  },
+  "required": [
+    "identifier_key"
+  ],
+  "type": "object"
+}

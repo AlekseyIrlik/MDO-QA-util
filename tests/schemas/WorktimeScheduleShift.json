@@ -1,0 +1,21 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "schedule_intervals": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "./WorktimeScheduleInterval.json"
+          },
+          "title": "ScheduleIntervals",
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "ScheduleIntervals"
+    }
+  },
+  "type": "object"
+}

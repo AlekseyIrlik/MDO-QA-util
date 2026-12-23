@@ -1,0 +1,17 @@
+name: добавить наборы настраиваемых полей
+method: POST
+endpoint: /manage/custom_field/custom_fields_set_add
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  items:
+    - groups:
+        - fields:
+            - id: ${ID}
+              parameters: {}
+      title: ${TITLE}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/CustomFieldsSetAddResponse.json

@@ -1,0 +1,13 @@
+name: удалить профили доступа
+method: POST
+endpoint: /permission/access_profile/access_profiles_delete
+headers:
+  Accept: application/json
+  Authorization: Bearer ${API_TOKEN}
+  Content-Type: application/json
+body:
+  ids:
+    - ${IDS}
+expected_status_code: 200
+validation:
+  json_schema_path: ../schemas/AccessProfilesDeleteResponse.json
